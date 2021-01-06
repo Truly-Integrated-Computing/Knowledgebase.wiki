@@ -1,1 +1,1 @@
-This is for the Issue Guidelines page.
+This is for the Issue Guidelines section.
