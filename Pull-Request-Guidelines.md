@@ -1,1 +1,1 @@
-This is for the Pull Request Guidelines.
+This is for the Pull Request Guidelines section.
