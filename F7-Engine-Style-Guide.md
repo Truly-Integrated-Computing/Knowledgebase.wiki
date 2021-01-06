@@ -1,4 +1,4 @@
-# [Fathom 7 - ](https://gamemak.in) UE4 Style Guide() {
+# [Fathom 7](https://fathom7.com) Engine Style Guide
 
 **Forked from [Allar's ue4-style-guide](https://github.com/Allar/ue4-style-guide). Repurposed for F7 Methods**
 
@@ -1410,4 +1410,4 @@ See [LICENSE](/LICENSE)
 
 We encourage you to fork this guide and change the rules to fit your team's style guide. Below, you may list some amendments to the style guide. This allows you to periodically update your style guide without having to deal with merge conflicts.
 
-# };
+#
