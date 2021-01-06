@@ -151,6 +151,8 @@ For unique but generic variations of assets, `Variant` is a two digit number sta
 
 Depending on how your asset variants are made, you can chain together variant names. For example, if you are creating flooring assets for an Arch Viz project you should use the base name `Flooring` with chained variants such as `Flooring_Marble_01`, `Flooring_Maple_01`, `Flooring_Tile_Squares_01`.
 
+While not native to Unreal, using the *Prefabricator* plugin we are able to create Unity style Prefab objects. These objects are combination meshes of their parent content. They will be stored in a "Prefabs" folder within the parent folder for easy identification. They also utilize a unique naming convention `PRF_ItemThing_P` detailed below.
+
 <a name="1.1-examples"></a>
 #### 1.1 Examples
 
@@ -206,6 +208,8 @@ When naming an asset use these tables to determine the prefix and suffix to use 
 
 > 1.2.12 [Effects](#anc-effects)
 
+> 1.2.13 [Prefabs](#anc-prefabs)
+
 <a name="anc-common"></a>
 <a name="1.2.1"></a>
 #### 1.2.1 Most Common ![#](https://img.shields.io/badge/lint-supported-green.svg)
@@ -219,9 +223,10 @@ When naming an asset use these tables to determine the prefix and suffix to use 
 | Level (Geometry)        |            | _Geo       |                                  |
 | Level (Gameplay)        |            | _Gameplay  |                                  |
 | Blueprint               | BP_        |            |                                  |
+| Prefab                  | PRF_       | _?         | See [Prefabs](#anc-frefabs)                                 |
 | Material                | M_         |            |                                  |
 | Static Mesh             | S_         |            | Many use SM_. We use S_.         |
-| Skeletal Mesh           | SKM_        |            |                                  |
+| Skeletal Mesh           | SKM_       |            |                                  |
 | Texture                 | T_         | _?         | See [Textures](#anc-textures)    |
 | Particle System         | PS_        |            |                                  |
 | Widget Blueprint        | WBP_       |            |                                  |
@@ -414,6 +419,19 @@ Packing 4 channels of data into a texture (RGBA) is not recommended except for a
 | Particle System         | PS_        |            |                                  |
 | Material (Post Process) | PP_        |            |                                  |
 
+<a name="anc-prefabs"></a>
+<a name="1.2.13"></a>
+### 1.2.13 Prefabs ![#](https://img.shields.io/badge/lint-supported-green.svg)
+
+| Asset Type              | Prefix     | Suffix     | Notes                            |
+| ----------------------- | ---------- | ---------- | -------------------------------- |
+| Interactable            | PRF_       | _I         |                                  |
+| Prop                    | PRF_       | _P         |                                  |
+| Nature                  | PRF_       | _NF        |                                  |
+| Terrain                 | PRF_       | _TR        |                                  |
+| Characters              | PRF_       | _NPC       |                                  |
+| Environment             | PRF_       | _ENV       | Used for anything that actually builds the level (structures, etc)                                 |
+
 **[⬆ Back to Top](#table-of-contents)**
 
 
@@ -466,6 +484,7 @@ There are multiple ways to lay out the content of a UE4 project. In this style, 
             |-- Campaign2
         |-- Models
             |-- Buildings
+                |--- Prefabs
             |-- Nature
             |-- Props
             |-- Terrain
