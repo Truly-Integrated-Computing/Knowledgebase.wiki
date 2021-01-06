@@ -1,4 +1,4 @@
-[[https://github.com/https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/blob/main/images/F7ds_Horizontal_Inverted_Transparent.png|alt=F7-Logo]]
+[[https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/blob/main/images/F7ds_Horizontal_Inverted_Transparent.png|alt=F7-Logo]]
 ***
 Welcome to the F7-Style-Guide wiki!
 
