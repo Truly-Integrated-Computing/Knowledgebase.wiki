@@ -160,7 +160,7 @@ While not native to Unreal, using the *Prefabricator* plugin we are able to crea
 
 | Asset Type              | Asset Name                                                 |
 | ----------------------- | ---------------------------------------------------------- |
-| Skeletal Mesh           | SK_Bob                                                     |
+| Skeletal Mesh           | SKM_Bob                                                     |
 | Material                | M_Bob                                                      |
 | Texture (Diffuse/Albedo)| T_Bob_D                                                    |
 | Texture (Normal)        | T_Bob_N                                                    |
@@ -170,9 +170,9 @@ While not native to Unreal, using the *Prefabricator* plugin we are able to crea
 
 | Asset Type              | Asset Name                                                 |
 | ----------------------- | ---------------------------------------------------------- |
-| Static Mesh (01)        | S_Rock_01                                                  |
-| Static Mesh (02)        | S_Rock_02                                                  |
-| Static Mesh (03)        | S_Rock_03                                                  |
+| Static Mesh (01)        | SM_Rock_01                                                  |
+| Static Mesh (02)        | SM_Rock_02                                                  |
+| Static Mesh (03)        | SM_Rock_03                                                  |
 | Material                | M_Rock                                                     |
 | Material Instance (Snow)| MI_Rock_Snow                                               |
 
@@ -225,7 +225,7 @@ When naming an asset use these tables to determine the prefix and suffix to use 
 | Blueprint               | BP_        |            |                                  |
 | Prefab                  | PRF_       | _?         | See [Prefabs](#anc-frefabs)                                 |
 | Material                | M_         |            |                                  |
-| Static Mesh             | S_         |            | Many use SM_. We use S_.         |
+| Static Mesh             | SM_         |            | Many use S_. We use SM_.         |
 | Skeletal Mesh           | SKM_       |            |                                  |
 | Texture                 | T_         | _?         | See [Textures](#anc-textures)    |
 | Particle System         | PS_        |            |                                  |
@@ -249,7 +249,7 @@ When naming an asset use these tables to determine the prefix and suffix to use 
 | Morph Target            | MT_        |            |                                  |
 | Paper Flipbook          | PFB_       |            |                                  |
 | Rig                     | Rig_       |            |                                  |
-| Skeletal Mesh           | SK_        |            |                                  |
+| Skeletal Mesh           | SKM_        |            |                                  |
 | Skeleton                | SKEL_      |            |                                  |
 
 <a name="anc-ai"></a>
