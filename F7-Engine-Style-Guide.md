@@ -310,7 +310,7 @@ When naming an asset use these tables to determine the prefix and suffix to use 
 | Texture (Roughness)     | T_         | _R         |                                  |
 | Texture (Alpha/Opacity) | T_         | _O         |                                  |
 | Texture (Ambient Occlusion) | T_     | _AO         |                                  |
-| Texture (Height)          | T_         | _H         |                                  |
+| Texture (Height/Displacement)          | T_         | _H         |                                  |
 | Texture (Bump)          | T_         | _B         |                                  |
 | Texture (Emissive)      | T_         | _E         |                                  |
 | Texture (Mask)          | T_         | _M         |                                  |
