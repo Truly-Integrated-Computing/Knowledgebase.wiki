@@ -36,7 +36,7 @@ At **Fathom 7**, we default to the *Pascal_Snake_Case* naming convention (this e
 
 >###### Pascal_Snake_Case
 >
-> Capitalize every word and add nderlines for spaces, e.g. `Desert_Eagle`, `Style_Guide`, `A_Series_Of_Words`. 
+> Capitalize every word and add underlines for spaces, e.g. `Desert_Eagle`, `Style_Guide`, `A_Series_Of_Words`. 
 >
 > ###### pothole_case
 > Words start lowercase and separated by an underscore, e.g. `desert_eagle`, `style_guide`, `a_series_of_words`.
