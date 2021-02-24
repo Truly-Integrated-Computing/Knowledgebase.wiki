@@ -32,13 +32,16 @@ The word 'map' generally refers to what the average person calls a 'level' and m
 <a name="terms-cases"></a>
 ##### Cases
 
-At **Fathom 7**, we default to the *pothole_case* naming convention (this excludes asset names, see [Asset Naming Conventions](#anc) for more information). However, there are a few different ways you can name things that you should be aware of. Here are the common casing types:
+At **Fathom 7**, we default to the *Pascal_Snake_Case* naming convention (this excludes asset names, see [Asset Naming Conventions](#anc) for more information). However, there are a few different ways you can name things that you should be aware of. Here are the common casing types:
 
+>###### Pascal_Snake_Case
+>
+> Capitalize every word and add nderlines for spaces, e.g. `Desert_Eagle`, `Style_Guide`, `A_Series_Of_Words`. 
+>
 > ###### pothole_case
->
 > Words start lowercase and separated by an underscore, e.g. `desert_eagle`, `style_guide`, `a_series_of_words`.
-> ###### PascalCase
 >
+> ###### PascalCase
 > Capitalize every word and remove all spaces, e.g. `DesertEagle`, `StyleGuide`, `ASeriesOfWords`.
 > 
 > ###### camelCase
