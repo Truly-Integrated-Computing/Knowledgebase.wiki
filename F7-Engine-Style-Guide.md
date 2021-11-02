@@ -16,12 +16,86 @@ Many of the following principles are written as **un-specific** guidelines as th
 <a name="toc"></a>
 ## Table of Contents
 
+> [Important Terminology](#terms) 
+>   
 > 0. [Principles](#0)
+> 1. [Asset Naming Conventions](#1)
+> 2. [Content Directory Structures](#2)
+> 3. [Scripting and Blueprints](#3)
+> 4. [Meshes and Static Objects](#4)
+> 5. [Particle Systems](#5)
+> 6. [Levels, Maps, Scenes](#6)
+> 7. [Textures](#7)
 
 
 
 
 ---
+
+<a name="terms"></a>
+## Important Terminology
+
+Before we get into some specific guides and examples, a few important terms are highlighted below to help with any misunderstanding. 
+
+<a name="terms-level-map"></a>
+##### Levels/Maps/Scenes
+
+The word 'map' generally refers to what the average person calls a 'level' and may be used interchangeably. See this term's history [here](https://en.wikipedia.org/wiki/Level_(video_gaming)). These are collections of objects, assets, and logic that deliver game functionality. *Unity calls these: Scenes*.
+
+<a name="terms-prefab"></a>
+##### Prefabs
+
+Prefabs are a *Unity* specific term for objects that be created to store, configure, and access a unique object with all of its associated objects as a **linked reference**. *While we 'replicate' this functionality using a plugin called 'Prefabricator', Unreal does not have this functionality natively and its closes reference is a Actor or Blueprint object.*
+
+<a name="terms-cases"></a>
+##### Cases
+
+At **Fathom 7**, we default to the *Pascal_Snake_Case* naming convention (this excludes asset names, see [Asset Naming Conventions](#anc) for more information). However, there are a few different ways you can name things that you should be aware of. Here are the common casing types:
+
+>###### Pascal_Snake_Case
+> Capitalize every word and add underlines for spaces, e.g. `Desert_Eagle`, `Style_Guide`, `A_Series_Of_Words`. 
+>
+> ###### pothole_case
+> Words start lowercase and separated by an underscore, e.g. `desert_eagle`, `style_guide`, `a_series_of_words`.
+>
+> ###### PascalCase
+> Capitalize every word and remove all spaces, e.g. `DesertEagle`, `StyleGuide`, `ASeriesOfWords`.
+> 
+> ###### camelCase
+> The first letter is always lowercase but every following word starts with uppercase, e.g. `desertEagle`, `styleGuide`, `aSeriesOfWords`.
+> 
+> ###### Snake_case
+> Words can arbitrarily start upper or lowercase but words are separated by an underscore, e.g. `desert_Eagle`, `Style_Guide`, `a_series_of_words`.
+
+*Note:* Naming conventions are _almost always_ driven by the conventions adopted by the primary language, and as such are determined on a **Project by Project** basis. Please make sure you are aware of the individual styles and conventions of every project before defaulting to the **'F7 Way'**. *Additionally, these naming conventions do not apply to Github; see [here]() for more information on Github specific conventions.*
+
+> Some important exceptions to this rule are highlighted in some of the below sections, however when in doubt Pascal_Snake is a valid choice for any naming convetion.
+
+
+
+<a name="terms-var-prop"></a>
+##### Variables / Properties
+
+The words 'variable' and 'property' in most contexts are interchangeable. If they are both used together in the same context however:
+
+<a name="terms-property"></a>
+###### Property 
+Usually refers to a variable defined in a class. For example, if `BP_Barrel` had a variable `bExploded`, `bExploded` may be referred to as a property of `BP_Barrel`. 
+
+When in the context of a class, often used to imply accessing previously defined data.
+
+<a name="terms-variable"></a>
+###### Variable 
+Usually refers to a variable defined as a function argument or a local variable inside a function.
+
+When in the context of a class, often used to convey discussion about its definition and what it will hold.
+
+
+<a name="terms-serializable"></a>
+##### Serializable
+
+A 'serializable variable' is one that is shown in the Inspector window. See [Serializable](https://docs.unity3d.com/Manual/script-Serialization.html) for more information.
+
 
 <a name="0"></a>
 ## 0. Principles
@@ -71,86 +145,9 @@ Fathom 7 employees aren't lawyers, but don't introduce illegal actions and behav
 
 --- 
 
-<a name="terms"></a>
-## Important Terminology
-
-Before we get into some specific examples, a few important terms are highlighted below. 
-
-<a name="terms-level-map"></a>
-##### Levels/Maps/Scenes
-
-The word 'map' generally refers to what the average person calls a 'level' and may be used interchangeably. See this term's history [here](https://en.wikipedia.org/wiki/Level_(video_gaming)). These are collections of objects, assets, and logic that deliver game functionality. *Unity calls these: Scenes*.
-
-<a name="terms-prefab"></a>
-##### Prefabs
-
-Prefabs are a *Unity* specific term for objects that be created to store, configure, and access a unique object with all of its associated objects as a **linked reference**. *While we include this functionality using a plugin called 'Prefabricator', Unreal does not have this functionality natively and its closes reference is a Actor or Blueprint object.*
-
-<a name="terms-cases"></a>
-##### Cases
-
-At **Fathom 7**, we default to the *Pascal_Snake_Case* naming convention (this excludes asset names, see [Asset Naming Conventions](#anc) for more information). However, there are a few different ways you can name things that you should be aware of. Here are the common casing types:
-
->###### Pascal_Snake_Case
-> Capitalize every word and add underlines for spaces, e.g. `Desert_Eagle`, `Style_Guide`, `A_Series_Of_Words`. 
->
-> ###### pothole_case
-> Words start lowercase and separated by an underscore, e.g. `desert_eagle`, `style_guide`, `a_series_of_words`.
->
-> ###### PascalCase
-> Capitalize every word and remove all spaces, e.g. `DesertEagle`, `StyleGuide`, `ASeriesOfWords`.
-> 
-> ###### camelCase
-> The first letter is always lowercase but every following word starts with uppercase, e.g. `desertEagle`, `styleGuide`, `aSeriesOfWords`.
-> 
-> ###### Snake_case
-> Words can arbitrarily start upper or lowercase but words are separated by an underscore, e.g. `desert_Eagle`, `Style_Guide`, `a_series_of_words`.
-
-*Note:* Naming conventions are _almost always_ driven by the conventions adopted by the primary language, and as such are determined on a **Project by Project** basis. Please make sure you are aware of the individual styles and conventions of every project before defaulting to the **'F7 Way'**. *Additionally, these naming conventions do not apply to Github; see [here]() for more information on Github specific conventions.*
-
-
-
-<a name="terms-var-prop"></a>
-##### Variables / Properties
-
-The words 'variable' and 'property' in most contexts are interchangeable. If they are both used together in the same context however:
-
-<a name="terms-property"></a>
-###### Property 
-Usually refers to a variable defined in a class. For example, if `BP_Barrel` had a variable `bExploded`, `bExploded` may be referred to as a property of `BP_Barrel`. 
-
-When in the context of a class, often used to imply accessing previously defined data.
-
-<a name="terms-variable"></a>
-###### Variable 
-Usually refers to a variable defined as a function argument or a local variable inside a function.
-
-When in the context of a class, often used to convey discussion about its definition and what it will hold.
-
-
-<a name="terms-serializable"></a>
-##### Serializable
-
-A 'serializable variable' is one that is shown in the Inspector window. See [Serializable](https://docs.unity3d.com/Manual/script-Serialization.html) for more information.
-
-
 **[⬆ Back to Top](#toc)**
 
 ---
-
-<a name="toc"></a>
-## Table of Contents
-
-> 1. [Asset Naming Conventions](#anc)
-> 1. [Directory Structure](#structure)
-> 1. [Blueprints](#bp)
-> 1. [Static Meshes](#s)
-> 1. [Particle Systems](#ps)
-> 1. [Levels / Maps](#levels)
-> 1. [Textures](#textures)
-
----
-
 <a name="anc"></a>
 <a name="1"></a>
 ## 1. Asset Naming Conventions
@@ -236,7 +233,7 @@ When naming an asset use these tables to determine the prefix and suffix to use 
 
 <a name="anc-common"></a>
 <a name="1.2.1"></a>
-#### 1.2.1 Most Common ![#](https://img.shields.io/badge/lint-supported-green.svg)
+#### 1.2.1 Most Common
 
 | Asset Type              | Prefix     | Suffix     | Notes                            |
 | ----------------------- | ---------- | ---------- | -------------------------------- |
@@ -257,7 +254,7 @@ When naming an asset use these tables to determine the prefix and suffix to use 
 
 <a name="anc-animations"></a>
 <a name="1.2.2"></a>
-#### 1.2.2 Animations ![#](https://img.shields.io/badge/lint-supported-green.svg)
+#### 1.2.2 Animations
 
 | Asset Type              | Prefix     | Suffix     | Notes                            |
 | ----------------------- | ---------- | ---------- | -------------------------------- |
@@ -278,7 +275,7 @@ When naming an asset use these tables to determine the prefix and suffix to use 
 
 <a name="anc-ai"></a>
 <a name="1.2.3"></a>
-### 1.2.3 Artificial Intelligence ![#](https://img.shields.io/badge/lint-supported-green.svg)
+### 1.2.3 Artificial Intelligence
 
 | Asset Type              | Prefix     | Suffix     | Notes                            |
 | ----------------------- | ---------- | ---------- | -------------------------------- |
@@ -293,7 +290,7 @@ When naming an asset use these tables to determine the prefix and suffix to use 
 
 <a name="anc-bp"></a>
 <a name="1.2.4"></a>
-### 1.2.4 Blueprints ![#](https://img.shields.io/badge/lint-supported-green.svg)
+### 1.2.4 Blueprints
 
 | Asset Type              | Prefix     | Suffix     | Notes                            |
 | ----------------------- | ---------- | ---------- | -------------------------------- |
@@ -309,7 +306,7 @@ When naming an asset use these tables to determine the prefix and suffix to use 
 
 <a name="anc-materials"></a>
 <a name="1.2.5"></a>
-### 1.2.5 Materials ![#](https://img.shields.io/badge/lint-supported-green.svg)
+### 1.2.5 Materials
 
 | Asset Type                    | Prefix     | Suffix     | Notes                            |
 | ----------------------------- | ---------- | ---------- | -------------------------------- |
@@ -324,7 +321,7 @@ When naming an asset use these tables to determine the prefix and suffix to use 
 
 <a name="anc-textures"></a>
 <a name="1.2.6"></a>
-### 1.2.6 Textures ![#](https://img.shields.io/badge/lint-supported-green.svg)
+### 1.2.6 Textures
 
 | Asset Type              | Prefix     | Suffix     | Notes                            |
 | ----------------------- | ---------- | ---------- | -------------------------------- |
@@ -349,7 +346,7 @@ When naming an asset use these tables to determine the prefix and suffix to use 
 
 <a name="anc-textures-packing"></a>
 <a name="1.2.6.1"></a>
-#### 1.2.6.1 Texture Packing ![#](https://img.shields.io/badge/lint-unsupported-red.svg)
+#### 1.2.6.1 Texture Packing 
 It is common practice to pack multiple layers of texture data into one texture. An example of this is packing Emissive, Roughness, Ambient Occlusion together as the Red, Green, and Blue channels of a texture respectively. To determine the suffix, simply stack the given suffix letters from above together, e.g. `_ERO`.
 
 <a name="1.2.6.1-examples"></a>
@@ -371,7 +368,7 @@ It is common practice to pack multiple layers of texture data into one texture. 
 
 <a name="anc-misc"></a>
 <a name="1.2.7"></a>
-### 1.2.7 Miscellaneous ![#](https://img.shields.io/badge/lint-supported-green.svg)
+### 1.2.7 Miscellaneous 
 
 | Asset Type                 | Prefix     | Suffix     | Notes                            |
 | -------------------------- | ---------- | ---------- | -------------------------------- |
@@ -399,7 +396,7 @@ It is common practice to pack multiple layers of texture data into one texture. 
 
 <a name="anc-paper2d"></a>
 <a name="1.2.8"></a>
-### 1.2.8 Paper 2D ![#](https://img.shields.io/badge/lint-supported-green.svg)
+### 1.2.8 Paper 2D
 
 | Asset Type              | Prefix     | Suffix     | Notes                            |
 | ----------------------- | ---------- | ---------- | -------------------------------- |
@@ -411,7 +408,7 @@ It is common practice to pack multiple layers of texture data into one texture. 
 
 <a name="anc-physics"></a>
 <a name="1.2.9"></a>
-### 1.2.9 Physics ![#](https://img.shields.io/badge/lint-supported-green.svg)
+### 1.2.9 Physics 
 
 | Asset Type              | Prefix     | Suffix     | Notes                            |
 | ----------------------- | ---------- | ---------- | -------------------------------- |
@@ -421,7 +418,7 @@ It is common practice to pack multiple layers of texture data into one texture. 
 
 <a name="anc-sounds"></a>
 <a name="1.2.10"></a>
-### 1.2.10 Sounds ![#](https://img.shields.io/badge/lint-supported-green.svg)
+### 1.2.10 Sounds
 
 | Asset Type              | Prefix     | Suffix     | Notes                            |
 | ----------------------- | ---------- | ---------- | -------------------------------- |
@@ -438,7 +435,7 @@ It is common practice to pack multiple layers of texture data into one texture. 
 
 <a name="anc-ui"></a>
 <a name="1.2.11"></a>
-### 1.2.11 User Interface ![#](https://img.shields.io/badge/lint-supported-green.svg)
+### 1.2.11 User Interface
 
 | Asset Type              | Prefix     | Suffix     | Notes                            |
 | ----------------------- | ---------- | ---------- | -------------------------------- |
@@ -449,7 +446,7 @@ It is common practice to pack multiple layers of texture data into one texture. 
 
 <a name="anc-effects"></a>
 <a name="1.2.12"></a>
-### 1.2.12 Effects ![#](https://img.shields.io/badge/lint-supported-green.svg)
+### 1.2.12 Effects
 
 | Asset Type              | Prefix     | Suffix     | Notes                            |
 | ----------------------- | ---------- | ---------- | -------------------------------- |
@@ -458,7 +455,7 @@ It is common practice to pack multiple layers of texture data into one texture. 
 
 <a name="anc-prefabs"></a>
 <a name="1.2.13"></a>
-### 1.2.13 Prefabs ![#](https://img.shields.io/badge/lint-supported-green.svg)
+### 1.2.13 Prefabs
 
 | Asset Type              | Prefix     | Suffix     | Notes                            |
 | ----------------------- | ---------- | ---------- | -------------------------------- |
@@ -469,12 +466,15 @@ It is common practice to pack multiple layers of texture data into one texture. 
 | Characters              | PRF_       | _NPC       |                                  |
 | Environment             | PRF_       | _ENV       | Used for anything that actually builds the level (structures, etc)                                 |
 
-**[⬆ Back to Top](#table-of-contents)**
+--- 
 
+**[⬆ Back to Top](#toc)**
+
+---
 
 <a name="2"></a>
 <a name="structure"></a>
-## 2. Content Directory Structure ![#](https://img.shields.io/badge/lint-partial_support-yellow.svg)
+## 2. Content Directory Structure
 
 Equally important as asset names, the directory structure style of a project should be considered **law**. Asset naming conventions and content directory structure go hand in hand, and a violation of either causes unneeded chaos.
 
@@ -554,9 +554,9 @@ The reasons for this structure are listed in the following sub-sections.
 
 > 2.2 [Top-Level Folders](#structure-top-level)
 
-> 2.3 [Developer Folders](#structure-developers)
+> 2.3 [`Assets` and `AssetTypes`](#structure-assettypes)
 
-> 2.4 [Maps](#structure-maps)
+> 2.4 [Developer Folders](#structure-developers)
 
 > 2.5 [Core](#structure-core)
 
@@ -566,13 +566,15 @@ The reasons for this structure are listed in the following sub-sections.
 
 > 2.8 [SDK Folders](#structure-sdks)
 
-> 2.9 [`Assets` and `AssetTypes`](#structure-assettypes)
+> 2.9 [Maps](#structure-maps)
 
-> 2.10 [Large Sets](#structure-large-sets)
+> 2.10 [Material Library](#structure-material-library)
 
-> 2.11 [Material Library](#structure-material-library)
+> 2.11 [Large Sets](#structure-large-sets)
 
 > 2.12 [_Prototype](#structure-prototype)
+
+> 2.13 [Scene Directory](#structure-scene)
 
 
 <a name="2.1"></a>
@@ -582,9 +584,9 @@ The reasons for this structure are listed in the following sub-sections.
 These are common rules for naming any folder in the content structure.
 
 <a name="2.1.1"></a>
-#### 2.1.1 Always Use PascalCase
+#### 2.1.1 Use PascalCase
 
-PascalCase refers to starting a name with a capital letter and then instead of using spaces, every following word also starts with a capital letter. For example, `DesertEagle`, `RocketPistol`, and `ASeriesOfWords`.
+PascalCase refers to starting a name with a capital letter and then instead of using spaces, every following word also starts with a capital letter. For example, `DesertEagle`, `RocketPistol`, and `ASeriesOfWords`. We do this as it reduces the number of characters in a directory layout as both Unreal and Unity have file path length limitations. Additionally PascalCase is a bit easier to read at a glance. See [section 2.1.3](#2.1.3) for more details on why we break Pascal_Snake_Case here. 
 
 See [Cases](#terms-cases).
 
@@ -601,6 +603,9 @@ If one of your game characters is named 'Zoë', its folder name should be `Zoe`.
 Related to this, if your project has [unexplained issues](https://answers.unrealengine.com/questions/101207/undefined.html) and your computer's user name has a Unicode character (i.e. your name is `Zoë`), any project located in your `My Documents` folder will suffer from this issue. Often simply moving your project to something like `D:\Project` will fix these mysterious issues.
 
 Using other characters outside `a-z`, `A-Z`, and `0-9` such as `@`, `-`, `_`, `,`, `*`, and `#` can also lead to unexpected and hard to track issues on other platforms, source control, and weaker engineering tools. 
+
+
+
 
 <a name="2.2"></a>
 <a name="structure-top-level"><a>
@@ -653,92 +658,12 @@ You can not trust marketplace content to fully conform to the [top level folder 
 
 When adhering to [2.2](#2.2), the worst marketplace conflict you can have is if two marketplace assets both have the same Epic sample content. If all your assets are in a project specific folder, including sample content you may have moved into your folder, your project will never break.
 
-<a name="2.2.4"></a>
-#### 2.2.4 DLC, Sub-Projects, and Patches Are Easily Maintained
 
-If your project plans to release DLC or has multiple sub-projects associated with it that may either be migrated out or simply not cooked in a build, assets relating to these projects should have their own separate top level content folder. This make cooking DLC separate from main project content far easier. Sub-projects can also be migrated in and out with minimal effort. If you need to change a material of an asset or add some very specific asset override behavior in a patch, you can easily put these changes in a patch folder and work safely without the chance of breaking the core project.
 
-<a name="2.3"></a>
-<a name="structure-developers"></a>
-### 2.3 Use Developers Folder For Local Testing
 
-During a project's development, it is very common for team members to have a sort of 'sandbox' where they can experiment freely without risking the core project. Because this work may be ongoing, these team members may wish to put their assets on a project's source control server. Not all teams require use of Developer folders, but ones that do use them often run into a common problem with assets submitted to source control.
-
-It is very easy for a team member to accidentally use assets that are not ready for use which will cause issues once those assets are removed. For example, an artist may be iterating on a modular set of static meshes and still working on getting their sizing and grid snapping correct. If a world builder sees these assets in the main project folder, they might use them all over a level not knowing they could be subject to incredible change and/or removal. This causes massive amounts of re-working by everyone on the team to resolve.
-
-If these modular assets were placed in a Developer folder, the world builder should never of had a reason to use them and the whole issue would never happen. The Content Browser has specific View Options that will hide Developer folders (they are hidden by default) making it impossible to accidentally use Developer assets under normal use.
-
-Once the assets are ready for use, an artist simply has to move the assets into the project specific folder and fix up redirectors. This is essentially 'promoting' the assets from experimental to production.
-
-<a name="2.4"></a>
-<a name="structure-maps"></a>
-### 2.4 All Map Files Belong In A Folder Called Maps
-
-Map files are incredibly special and it is common for every project to have its own map naming system, especially if they work with sub-levels or streaming levels. No matter what system of map organization is in place for the specific project, all levels should belong in `/Content/ProjectName/Maps`.
-
-Being able to tell someone to open a specific map without having to explain where it is is a great time saver and general 'quality of life' improvement. It is common for levels to be within sub-folders of `Maps`, such as `Maps/Campaign1/` or `Maps/Arenas`, but the most important thing here is that they all exist within `/Content/ProjectName/Maps`.
-
-This also simplifies the job of cooking for engineers. Wrangling levels for a build process can be extremely frustrating if they have to dig through arbitrary folders for them. If a team's maps are all in one place, it is much harder to accidentally not cook a map in a build. It also simplifies lighting build scripts as well as QA processes.
-
-<a name="2.5"></a>
-<a name="structure-core"></a>
-### 2.5 Use A `Core` Folder For Critical Scripts And Other Assets
-
-Use `/Content/ProjectName/Core` folder for assets that are absolutely fundamental to a project's workings. For example, base `GameMode`, `Character`, `PlayerController`, `GameState`, `PlayerState`, and related code should live here.
-
-This creates a very clear "don't touch these" message for other team members. Non-engineers should have very little reason to enter the `Core` folder. Following good code structure style, designers should be making their gameplay tweaks in child classes that expose functionality. World builders should be using prefab Blueprints in designated folders instead of potentially abusing base classes.
-
-For example, if your project requires pickups that can be placed in a level, there should exist a base Pickup class in `Core/Pickups` that defines base behavior for a pickup. Specific pickups such as a Health or Ammo should exist in a folder such as `/Content/ProjectName/Placeables/Pickups/`. Game designers can define and tweak pickups in this folder however they please, but they should not touch `Core/Pickups` as they may unintentionally break pickups project-wide.
-
-<a name="2.6"></a>
-<a name="structure-assettypes"></a>
-### 2.6 Do Not Create Folders Called `Assets` or `AssetTypes`
-
-<a name="2.6.1"></a>
-#### 2.6.1 Creating a folder named `Assets` is redundant.
-
-All assets are assets.
-
-<a name="2.6.2"></a>
-#### 2.6.2 Creating a folder named `Meshes`, `Textures`, or `Materials` is redundant.
-
-All asset names are named with their asset type in mind. These folders offer only redundant information and the use of these folders can easily be replaced with the robust and easy to use filtering system the Content Browser provides.
-
-Want to view only static mesh in `Environment/Rocks/`? Simply turn on the Static Mesh filter. If all assets are named correctly, they will also be sorted in alphabetical order regardless of prefixes. Want to view both static meshes and skeletal meshes? Simply turn on both filters. This eliminates the need to potentially have to `Control-Click` select two folders in the Content Browser's tree view.
-
-> This also extends the full path name of an asset for very little benefit. The `S_` prefix for a static mesh is only two characters, whereas `Meshes/` is seven characters.
-
-Not doing this also prevents the inevitability of someone putting a static mesh or a texture in a `Materials` folder.
-
-<a name="2.7"></a>
-<a name="structure-large-sets"></a>
-### 2.7 Very Large Asset Sets Get Their Own Folder Layout
-
-This can be seen as a pseudo-exception to [2.6](#2.6).
-
-There are certain asset types that have a huge volume of related files where each asset has a unique purpose. The two most common are Animation and Audio assets. If you find yourself having 15+ of these assets that belong together, they should be together.
-
-For example, animations that are shared across multiple characters should lay in `Characters/Common/Animations` and may have sub-folders such as `Locomotion` or `Cinematic`.
-
-> This does not apply to assets like textures and materials. It is common for a `Rocks` folder to have a large amount of textures if there are a large amount of rocks, however these textures are generally only related to a few specific rocks and should be named appropriately. Even if these textures are part of a [Material Library](#2.8).
-
-<a name="2.8"></a>
-<a name="structure-material-library"></a>
-### 2.8 `MaterialLibrary`
-
-Almost all of our projects will make use of master materials, layered materials, and forms of reusable materials or textures that do not belong to any subset of assets; these will be located in `Content/ProjectName/MaterialLibrary`.
-
-This way all 'global' materials have a place to live and are easily located.
-
-> This also makes it incredibly easy to enforce a 'use material instances only' policy within a project. If all artists and assets should be using material instances, then the only regular material assets that should exist are within this folder. You can easily verify this by searching for base materials in any folder that isn't the `MaterialLibrary`.
-
-The `MaterialLibrary` doesn't have to consist of purely materials. Shared utility textures, material functions, and other things of this nature should be stored here as well within folders that designate their intended purpose. For example, generic noise textures should be located in `MaterialLibrary/Utility`.
-
-Any testing or debug materials should be within `MaterialLibrary/Debug`. This allows debug materials to be easily stripped from a project before shipping and makes it incredibly apparent if production assets are using them if reference errors are shown.
-
-<a name="2.9"></a>
+<a name="2.2.5"></a>
 <a name="structure-no-empty-folders"></a>
-### 2.9 No Empty Folders
+#### 2.2.5 No Empty Folders
 
 There simply shouldn't be any empty folders. They clutter the content browser.
 
@@ -752,8 +677,187 @@ If you find that the content browser has an empty folder you can't delete, you s
 1. Ensure the folder is now gone.
 1. Submit changes to source control.
 
-**[⬆ Back to Top](#table-of-contents)**
 
+
+<a name="2.3"></a>
+<a name="structure-assettypes"></a>
+### 2.3 Do Not Create Folders Called `Assets` or `AssetTypes`
+
+<a name="2.3.1"></a>
+#### 2.3.1 Creating a folder named `Assets` is redundant.
+
+All assets are assets.
+
+<a name="2.3.2"></a>
+#### 2.3.2 Creating a folder named `Meshes`, `Textures`, or `Materials` is redundant.
+
+All asset names are named with their asset type in mind. These folders offer only redundant information and the use of these folders can easily be replaced with the robust and easy to use filtering system the Content Browser provides.
+
+Want to view only static mesh in `Environment/Rocks/`? Simply turn on the Static Mesh filter. If all assets are named correctly, they will also be sorted in alphabetical order regardless of prefixes. Want to view both static meshes and skeletal meshes? Simply turn on both filters. This eliminates the need to potentially have to `Control-Click` select two folders in the Content Browser's tree view.
+
+> This also extends the full path name of an asset for very little benefit. The `S_` prefix for a static mesh is only two characters, whereas `Meshes/` is seven characters.
+
+Not doing this also prevents the inevitability of someone putting a static mesh or a texture in a `Materials` folder.
+
+
+
+
+<a name="2.4"></a>
+<a name="structure-developers"></a>
+### 2.4 Use Developers Folder For Local Testing
+
+During a project's development, it is very common for team members to have a sort of 'sandbox' where they can experiment freely without risking the core project. Because this work may be ongoing, these team members may wish to put their assets on a project's source control server. Not all teams require use of Developer folders, but ones that do use them often run into a common problem with assets submitted to source control.
+
+It is very easy for a team member to accidentally use assets that are not ready for use which will cause issues once those assets are removed. For example, an artist may be iterating on a modular set of static meshes and still working on getting their sizing and grid snapping correct. If a world builder sees these assets in the main project folder, they might use them all over a level not knowing they could be subject to incredible change and/or removal. This causes massive amounts of re-working by everyone on the team to resolve.
+
+If these modular assets were placed in a Developer folder, the world builder should never of had a reason to use them and the whole issue would never happen. The Content Browser has specific View Options that will hide Developer folders (they are hidden by default) making it impossible to accidentally use Developer assets under normal use.
+
+Once the assets are ready for use, an artist simply has to move the assets into the project specific folder and fix up redirectors. This is essentially 'promoting' the assets from experimental to production.
+
+
+<a name="2.5"></a>
+<a name="structure-core"></a>
+### 2.5 Use a `Core` Folder for Critical Items and Assets that are 'Live'
+
+Use /Content/Project/Core folder for assets that are absolutely fundamental to a project's workings. For example, base GameMode, Character, PlayerController, GameState, PlayerState, and related Blueprints should live here.
+
+This creates a very clear "don't touch these" message for other team members. Non-engineers should have very little reason to enter the Core folder. Following good code structure style, designers should be making their gameplay tweaks in child classes that expose functionality. World builders should be using prefab Blueprints in designated folders instead of potentially abusing base classes.
+
+For example, if your project requires pickups that can be placed in a level, there should exist a base Pickup class in Core/Pickups that defines base behavior for a pickup. Specific pickups such as a Health or Ammo should exist in a folder such as /Content/Project/Placeables/Pickups/. Game designers can define and tweak pickups in this folder however they please, but they should not touch Core/Pickups as they may unintentionally break pickups project-wide.
+
+
+
+<a name="2.6"></a>
+<a name="structure-expansion"></a>
+### 2.5 Expansions, DLC's, Or Post-Release Work Should Have A High-Level Folder
+
+If your project plans to release DLC or has multiple sub-projects associated with it that may either be migrated out or simply not cooked in a build, assets relating to these projects should have their own separate top level content folder. This make cooking DLC separate from main project content far easier. Sub-projects can also be migrated in and out with minimal effort. If you need to change a material of an asset or add some very specific asset override behavior in a patch, you can easily put these changes in a patch folder and work safely without the chance of breaking the core project.
+
+
+<a name="2.7"></a>
+<a name="structure-plugins"></a>
+### 2.7 Any External Plugins Should Have Their Own Folder
+
+Moving Plugins to their own High Level folder helps easily identify where external tools are stored and which ones are in use. This helps when it comes time to update those plugins, and also ensures any supporting resources can easily be identified for dependency management and analysis.
+
+
+<a name="2.8"></a>
+<a name="structure-sdks"></a>
+### 2.7 Any External SDK's Should Have Their Own Folder
+
+Moving SDK's to their own High Level folder helps easily identify where external tools are stored and which ones are in use. This helps when it comes time to update those SDK's, and also ensures any supporting resources can easily be identified for dependency management and analysis.
+
+
+<a name="2.9"></a>
+<a name="structure-maps"></a>
+### 2.9 All Map Files Belong In A Folder Called Maps
+
+Map files are incredibly special and it is common for every project to have its own map naming system, especially if they work with sub-levels or streaming levels. No matter what system of map organization is in place for the specific project, all levels should belong in `/Content/ProjectName/Maps`.
+
+Being able to tell someone to open a specific map without having to explain where it is is a great time saver and general 'quality of life' improvement. It is common for levels to be within sub-folders of `Maps`, such as `Maps/Campaign1/` or `Maps/Arenas`, but the most important thing here is that they all exist within `/Content/ProjectName/Maps`.
+
+This also simplifies the job of cooking for engineers. Wrangling levels for a build process can be extremely frustrating if they have to dig through arbitrary folders for them. If a team's maps are all in one place, it is much harder to accidentally not cook a map in a build. It also simplifies lighting build scripts as well as QA processes.
+
+
+
+
+<a name="2.10"></a>
+<a name="structure-material-library"></a>
+### 2.10 `MaterialLibrary`
+
+Almost all of our projects will make use of master materials, layered materials, and forms of reusable materials or textures that do not belong to any subset of assets; these will be located in `Content/ProjectName/MaterialLibrary`.
+
+This way all 'global' materials have a place to live and are easily located.
+
+> This also makes it incredibly easy to enforce a 'use material instances only' policy within a project. If all artists and assets should be using material instances, then the only regular material assets that should exist are within this folder. You can easily verify this by searching for base materials in any folder that isn't the `MaterialLibrary`.
+
+The `MaterialLibrary` doesn't have to consist of purely materials. Shared utility textures, material functions, and other things of this nature should be stored here as well within folders that designate their intended purpose. For example, generic noise textures should be located in `MaterialLibrary/Utility`.
+
+Any testing or debug materials should be within `MaterialLibrary/Debug`. This allows debug materials to be easily stripped from a project before shipping and makes it incredibly apparent if production assets are using them if reference errors are shown.
+
+
+
+
+<a name="2.11"></a>
+<a name="structure-large-sets"></a>
+### 2.11 Very Large Asset Sets Get Their Own Folder Layout
+
+This can be seen as a pseudo-exception to [2.3](#2.3).
+
+There are certain asset types that have a huge volume of related files where each asset has a unique purpose. The two most common are Animation and Audio assets. If you find yourself having 15+ of these assets that belong together, they should be together.
+
+For example, animations that are shared across multiple characters should lay in `Characters/Common/Animations` and may have sub-folders such as `Locomotion` or `Cinematic`.
+
+> This does not apply to assets like textures and materials. It is common for a `Rocks` folder to have a large amount of textures if there are a large amount of rocks, however these textures are generally only related to a few specific rocks and should be named appropriately. Even if these textures are part of a [Material Library](#2.10).
+
+
+<a name="2.12"></a>
+<a name="structure-prototypes"></a>
+### 2.12 Seperating out Prototype Assets Is Crucial
+
+Along the same lines as _Debug Items and Materials; identifying what and where Prototype assets are used is crucial for when it comes time to bake the game. Having a dedicated place also helps team-members find existing tools to increase the speed of development. 
+
+
+<a name="2.13"></a>
+<a name="structure-scene"></a>
+### 2.13 Scene / Level Directory Structure
+
+After the project’s hierarchy, there’s also scene hierarchy. As before, we’ll present you a template. You can adjust it to your needs. Use named empty game objects as scene folders. **In Unreal you do not need to create empty game objects, you can just create folders.**
+
+Note: In order for the following system to work, you should **always** ensure that the objects are 'Empty Game Objects' with a 'zero'd' position @0,0,0 with a default rotation and scale. 
+
+### 2.13e1 Example Scene Directory Structure
+<pre>
+|-- <a href="#2.13.1">_Dynamic</a>
+|-- <a href="#2.13.2">_Debug</a>
+|-- <a href="#2.13.3">Managers</a>
+|-- GUI
+|-- Cameras
+|-- Lights
+|-- World
+    |-- Terrain
+    |-- Props
+|-- Gameplay
+    |-- Actors
+    |-- Items5
+</pre>
+
+<a name="2.13.1"></a>
+<a name="structure-scene-_dynamic"></a>
+#### 2.13.1 _Dynamic
+
+When instantiating objects at runtime, make sure to spawn them in as a child object of the _Dynamic category. We do this to ensure that we do not pollute the root of the hierarchy so we can easily navigate through all of our items. 
+
+<a name="2.13.2"></a>
+<a name="structure-scene-_debug"></a>
+#### 2.13.2 _Debug
+
+Debug scripts, graphics, objects, and other items are often needed to assist during development. *All* of these objects should be grouped under the '_Debug' container such that they can easily be identified and removed when the time comes. 
+
+
+<a name="2.13.3"></a>
+<a name="structure-scene-manager"></a>
+#### 2.13.3 Managers
+
+The Managers folder is for the various external scripts, functions, and utilities that are used to enable gameplay and other high-level game systems. Each unique system should have its own grouping within the Managers container object for ease of use. 
+
+*Note:* Empty objects that are only containers for scripts (meaning there are no interactable objects) should use the '@' sign as a prefix (ex: @Cheats, @MultiplayerConnection. etc)
+
+
+
+<a name="2.13.x"></a>
+<a name="structure-scene-rest"></a>
+#### 2.13.x The Rest
+
+The rest of the above structure should be self-explanatory. If you feel like the object you are working with does not fit in one of the above categories, feel free to make a new one *so long as it is consistent with existing style conventions*.
+
+Additionally, inside of the above categories, you should make consistent, discrete folder groupings that make sense to organize and keep the scene hierarchy clean and functional. **Your parents dont clean your room anymore, dont make your team clean up your mess either. Be kind to your team.**
+
+--- 
+
+**[⬆ Back to Top](#toc)**
+
+---
 
 <a name="3"></a>
 <a name="bp"></a>
@@ -767,6 +871,8 @@ As an example of how important teh following section is, read through [this](htt
 
 ### Sections
 
+> 3.0 [Organization](#bp-organization)   
+> 
 > 3.1 [Compiling](#bp-compiling)
 
 > 3.2 [Variables](#bp-vars)
@@ -774,6 +880,108 @@ As an example of how important teh following section is, read through [this](htt
 > 3.3 [Functions](#bp-functions)
 
 > 3.4 [Graphs](#bp-graphs)
+
+<a name="3.0"></a>
+<a name="bp-organization"></a>
+### 3.0 Organization
+
+<a name="3.0.1"></a>
+<a name="bp-organization-type"></a>
+#### 3.0.1 Class Types & Naming
+
+Code and blueprints should only contain **1** public type. Although multiple internal classes *are* allowed, more scripts are preferred both from a Code Review and Organizational standpoint. 
+
+Additionally, the name of the Class should clearly define both the intention and function of that class. 'public class SomethingCool' doesnt help explain that class externally, but 'public class PlayerHealthManager' explicitly defines intention.
+
+<a name="3.0.2"></a>
+<a name="bp-organization-namespaces"></a>
+#### 3.0.2 Use Namespaces
+
+Use a namespace to ensure your scoping of classes/enum/interface/etc won't conflict with existing ones from other namespaces or the global namespace. The project should at minimum use the projects name for the Namespace to prevent conflicts with any imported Third Party assets.
+
+
+<a name="3.0.3"></a>
+<a name="bp-organization-groupings"></a>
+#### 3.0.3 Group Properties/Classes/Methods Into Sections & Regions
+
+Grouping properties, classes, and methods into sections of like type and functionality help readability for other developers looking to utilize your code as well as modify / extend its functionality. While how you group items is largely up to personal preference here are some guidelines:
+
+1) List properties by complexity from boolean -> complex class types in order so that the more frequently used booleans, flags, and values are closer to the top. 
+2) Arrange these groups of properties by access type for easy identification of accessibility.
+   1) Public
+   2) Internal
+   3) Protected
+   4) Private
+3) Arrange functions by its lifecycle position:
+   1) Constructors
+   2) Events & Delegates
+   3) LifeCycle Methods (Awake, OnDestroy, FixedUpdate, etc)
+   4) Public Methods
+   5) Private Methods
+   6) Nested or Callback Methods
+4) Within function groupings, try to sort by relative frequency of calls (ex: place Update before OnDestroy)
+
+The #region directive enables you to collapse and hide sections of code in C# files. The ability to hide code selectively makes your files more manageable and easier to read.
+
+<a name="3.0.4"></a>
+<a name="bp-organization-comments"></a>
+#### 3.0.4 Comments, Summaries, and Documentation
+Comments should be used to describe intention, algorithmic overview, and/or logical flow. It would be ideal if from reading the comments alone someone other than the author could understand a function’s intended behavior and general operation.
+
+As a general rule, you should write comments in a way that help explain the 'why' of your code, not necessarily the 'what'. Good comments ride the line between over-self-explanatory, and in-depth to explain the process.
+> For example: a comment saying '//this adds this value to that' is useless. But '//we need to add velocity to our smoothing direction for proper calculation' helps a fellow dev understand your thought process
+
+While there are no minimum comment requirements and certainly some very small routines need no commenting at all, it is hoped that most routines will have comments reflecting the programmer’s intent and approach.
+
+##### 3.0.4.1 Basic Guidelines
+- Place the comment on a separate line, not at the end of a line of code
+- Place comments above the code instead of beside it where possible
+- Begin comment text with an uppercase letter
+- Insert one space between the comment delimiter (//) and the comment text
+- The // (two slashes) style of comment tags should be used in most situations, however Block comments /* */ are perfectly acceptable for longer paragraphs if necessary
+- If you do use a Block comment, the comment text should lie in the middle of the comment
+- **NEVER EVER submit code that has been commented out.** If it is commented, it should be removed. No exceptions.
+
+###### 3.0.4.1e1 Comment Examples
+```
+// Sample comment for a variable
+private int playerHealth = 500;
+```
+```
+/*
+This is a block comment that spans multiple lines. 
+Do some things. 
+And then end your comment. 
+*/
+```
+
+##### 3.0.4.2 Functions and XML Comments
+**All** functions should contain a XML Summary Block comment as this is an automated system that allows developers to gain documentation insights when implementing public functions elsewhere in code. If you write out your function and its parameters before the block comment, the comment will automatically detect and fill in assumed values. See [C# XML Documentation](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/xmldoc/) for more information and examples. 
+##### 3.0.4.3e1 XML Comment Example
+```
+/// <summary>
+/// Fire a gun
+/// </summary>
+/// <param name="x"> Number of times to fire</param>
+public void Fire(int x)
+{
+    // Fire the gun.
+}
+```
+
+##### 3.0.4.3 The TODO Comment
+While the //TODO: Comment is generally recognized as a helpful tool to remind a developer that something is a work in progress, often times this results in a code-smell for bad code. Try to resolve or remove any TODO functions as much as possible before submitting to source control. 
+
+##### 3.0.4.4 Spacing
+Use proper spacing when writing comments and standard functions. Spacing helps readability, so use it where it makes the most sense. A few exceptions:
+- Dont use a space after the parenthesis and function arguments
+- Dont use a space between function name and parenthesis
+- Dont use spaces inside brackets
+
+##### 3.0.4.4e1 Spacing Example
+```
+Console.In.Read(char, 0, 1);
+```
 
 <a name="3.1"></a>
 <a name="bp-compiling"></a>
@@ -1262,13 +1470,15 @@ This does not mean every cast node should have its failure handled. In many case
 
 All nodes in all blueprint graphs must have a purpose. You should not leave dangling blueprint nodes around that have no purpose or are not executed.
 
-**[⬆ Back to Top](#table-of-contents)**
+--- 
 
+**[⬆ Back to Top](#toc)**
+
+---
 
 <a name="4"></a>
 <a name="Static Meshes"></a>
-<a name="s"></a>
-## 4. Static Meshes !
+## 4. Static Meshes
 This section will focus on Static Mesh assets and their internals.
 
 ### Sections
@@ -1325,7 +1535,11 @@ Regardless of whether an asset is going to be used for collision in a level, all
 
 This is a subjective check on a per-project basis, however all assets should be scaled correctly to their project. Level designers or blueprint authors should not have to tweak the scale of meshes to get them to confirm in the editor. Scaling meshes in the engine should be treated as a scale override, not a scale correction.
 
-**[⬆ Back to Top](#table-of-contents)**
+--- 
+
+**[⬆ Back to Top](#toc)**
+
+---
 
 
 <a name="5"></a>
@@ -1345,7 +1559,11 @@ This section will focus on Particle System assets and their internals.
 
 All emitters in a Particle System should be named something descriptive and not left to their default name "Particle Emitter".
 
-**[⬆ Back to Top](#table-of-contents)**
+--- 
+
+**[⬆ Back to Top](#toc)**
+
+---
 
 
 <a name="6"></a>
@@ -1388,7 +1606,11 @@ It is normal during development for levels to occasionally not have lighting bui
 
 Levels should not have any [z-fighting](https://en.wikipedia.org/wiki/Z-fighting) in all areas visible to the player. 
 
-**[⬆ Back to Top](#table-of-contents)**
+--- 
+
+**[⬆ Back to Top](#toc)**
+
+---
 
 
 <a name="7"></a>
@@ -1435,7 +1657,11 @@ No texture should have a dimension that exceeds 8192 in size, unless you have a 
 
 Every texture has a Texture Group property used for LODing, and this should be set correctly based on its use. For example, all UI textures should belong in the UI texture group.
 
-**[⬆ Back to Top](#table-of-contents)**
+--- 
+
+**[⬆ Back to Top](#toc)**
+
+---
 
 
 ## Original Thanks To
@@ -1444,9 +1670,11 @@ Every texture has a Texture Group property used for LODing, and this should be s
 * [CosmoMyzrailGorynych](https://github.com/CosmoMyzrailGorynych)
 * [billymcguffin](https://github.com/billymcguffin)
 * [akenatsu](https://github.com/akenatsu)
+* [Justin Wasilenko](https://github.com/justinwasilenko)
 
 **Forked from from Allar's ue4-style-guide, Repurposed for F7 Methods**  
-Heavily inspired by the [Airbnb Javascript Style Guide](https://github.com/airbnb/javascript).
+**Unity Best Practices form JustinWasilenko's unity-style-guide, Repurposed for F7 Methods**   
+**Heavily inspired by the [Airbnb Javascript Style Guide](https://github.com/airbnb/javascript)**
 
 ## License
 
@@ -1454,7 +1682,11 @@ Copyright (c) 2021, Fathom 7 Digital Studios
 
 See [LICENSE](/LICENSE)
 
-**[⬆ Back to Top](#table-of-contents)**
+--- 
+
+**[⬆ Back to Top](#toc)**
+
+---
 
 
 ## Amendments
