@@ -33,3 +33,16 @@ _**Warning:** Make sure in step 2 that there was nothing to commit, as the steps
 5. _Optionally_, merge/rebase this fix to all other branches if possible. Otherwise, this error could pop up again when switching to those branches. Note that it may be necessary to repeat the initial fix for each branch as per step 1 to be safe, though it could be ok just to commit the affected files.
 
 _From:_ https://stackoverflow.com/questions/46704572/git-error-encountered-7-files-that-should-have-been-pointers-but-werent/57512696#57512696 
+
+
+***
+
+## Git Operations Result in error message `error: cannot spawn .git/hooks/pre-push: No such file or directory`:
+
+This problem is most likely caused by some interruption in the git pre-push process (either PC crash, network interruption, etc) that causes some git files to get corrupted. The following steps should resolve the problem:
+1. Open git terminal in repo in question
+2. Navigate to the hooks directory with `cd .git/hooks`
+3. Force remove the existing pre-push hook with `rm pre-push`
+4. Force update Git LFS with `git lfs update --force`
+
+_From:_ https://github.com/git-lfs/git-lfs/issues/2667
