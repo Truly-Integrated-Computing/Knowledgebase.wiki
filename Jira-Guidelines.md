@@ -3,11 +3,11 @@
 <a name="about jira"></a>
 # About Jira
 
-Jira is a project management software tool that allows teams to use Agile methodologies efficiently. When using Jira a team can track work, assign tasks, report bugs, and more. Jira is simple to start using, but powerful enough for even the most complex of proejcts and widely used over 65,000 companies worldwide to manage projects making it one of the top choices for agile teams. 
+Jira is a project management software tool that allows teams to use Agile methodologies efficiently. When using Jira a team can track work, assign tasks, report bugs, and more. Jira is simple to start using, but powerful enough for even the most complex of proejcts and widely used over 65,000 companies worldwide to manage projects making it one of the top choices for Agile teams. 
 
 <a name="style disclaimer"></a>
-#### ***Disclaimer:***
-*"PLACEHOLDER"*
+#### __Disclaimer:__
+_"PLACEHOLDER"*_
 
 
 <a name="toc"></a>
@@ -15,21 +15,33 @@ Jira is a project management software tool that allows teams to use Agile method
 
 ---
 > 0. [Important Terminology](#terms) 
-> 1. [Setup](#terms)   
->   1.1 [Account](#0)   
->   1.2 [Installation](#1)   
->   1.3 [Joining The Team](#2)
+> 1. [Feature Breakdown](#terms)   
+>   1.1 [Issues](#0)   
+>   1.2 [Tasks](#1)   
+>   1.3 [Sub-Tasks](#2)
+>   1.4 [Bugs](#3)   
+>   1.5 [Stories](#4)
+>   1.6 [Epics](#5)
+>   1.7 [Roadmaps](#6)   
+>   1.8 [Scrum Boards](#7)
+>   1.9 [Roadmaps](#8)   
+>   1.10 [Backlog](#9)
 >
-> 2. [Features](#terms)
->   2.1 [Scrum Boards](#0)
->   2.2 [Roadmaps](#1)
->   2.3 [Task Management](#2)
->   2.4 [Reporting Bugs](#3)
->   2.5 [Issues](#4)
+> 2. [Workflow](#terms)
+>   2.1 [Epics](#0)
+>   2.2 [Stories](#1)
+>   2.3 [Tasks](#2)
+>   2.4 [Bug Tickets](#3)
+>   2.5 [Sub-Tasks](#4)
+>   2.6 [Working With Issues](#5)
 >
-> 3. [Additional Information](#terms) 
->   3.1  [The Pros and Cons of Jira](#0)
->   3.2  [Jira vs Other Project Management Software](#1)
+> 3. [Workflow Process](#terms)
+>   3.1 [Bug Ticket Creation](#0)
+>   3.2 [Updating Task Status](#1)
+>
+> 4. [Additional Information](#terms) 
+>   4.1  [The Pros and Cons of Jira](#0)
+>   4.2  [Jira vs Other Project Management Software](#1)
 >
 
 <a name="Important Terminology"></a>
@@ -39,68 +51,44 @@ Jira is a project management software tool that allows teams to use Agile method
 An issue is a single piece of work represented in a project. Depending on the project this could be a individual task, a user story, bug report, research item, to-do-list item, etc. *To Jira, any item that _is not_ an Epic is an 'issue'.*
 
 #### Tasks:
+Tasks represent work that needs to be done in order to complete a sprint or scrum. In Jira, usually tasks are assigned to and kept track by the project manager or scrum master. 
 
 #### Sub-tasks:
+Sub-tasks are a smaller piece of work, broken off from the original task, that need to be completed in order to finish the original task it branched from. 
+
 #### Bugs: 
+A problem which impairs or prevents the functions of a product. 
 
 #### Stories:
-Also called “User Stories,” are short requirements or requests written from the perspective of an end user. [_add in more detail here_] 
+Also called “User Stories,” are short requirements or requests written from the perspective of an end user. Stories are smaller bodies of work that are related and independent in order to make up an epic. 
 
-**Epic:** Are large bodies of work that can be broken down into a number of smaller tasks ( _often called Stories_). An epic is a large portion of work that could span multiple sprints, but is more intended as a collection of similar tasks, stories, and bugs. 
+#### Epic: 
+Are large bodies of work that can be broken down into a number of smaller tasks ( _often called Stories_). An epic is a large portion of work that could span multiple sprints, but is more intended as a collection of similar tasks, stories, and bugs. 
 
-**Roadmaps:**  A visual representation that contains every epic a team is working on. These are used to help teams plan large pieces of work in advanced. Roadmaps offer quick and easy planning that helps teams better manage their dependencies and track progress on the big picture in real-time.
+#### Roadmaps: 
+A visual representation that contains every epic a team is working on. These are used to help teams plan large pieces of work in advanced. Roadmaps offer quick and easy planning that helps teams better manage their dependencies and track progress on the big picture in real-time.
 
-**Scrum Boards:** [_Insert more on what a Scrum Board is for than just this_] This allows a team to manage their sprints and backlogs.
+#### Scrum Boards:
+A visual display of the progress during the development cycle. This tool uses Agile methodology in order to track project status, set specific goals, delegating tasks, and plotting workflow. This allows a team to manage their sprints and backlogs. The Jira scrum board is essential for teams to manage complex projects.
 
-
-**Backlog:** Creates issues for the team to work on. 
-
-
+#### Backlog: 
+Creates issues for the team to work on. 
 
 ---
 **[⬆ Back to Top](#toc)**
 
 ---
-<a name="setup"></a>
-## 1. Setup
-
-<a name="1.1"></a>
-## 1.1 Account
-Before being able to access Jira and the teams projects, you must create an account. Follow these steps in order to setup your Jira account. 
-
-**Note: Creating an accout will require a Fathom 7 email address.**
-
-<a name="1.2"></a>
-## 1.2 Installation
-*Note: This step is optional because there is a web browser version that is appropriate to use as well.*
-
-## 1.3 Joining the Team
-After creating an account and installing Jira, it is time to join the team. 
-
---- 
-
-**[⬆ Back to Top](#toc)**
-
----
-
-<a name="Features"></a>
-## 2. Features
+<a name="Workflow"></a>
+## 2. Workflow
 
 <a name="2.1"></a>
 ## 2.1 Scrum Boards
 
-In order to finish a project or epic it may take multiple sprints. A scrum board displays the sprint a team is working on. The scrum board makes it easy to understand the sprints progression by allowing the team to view the tasks and issues divided up amongst the team. At the scrum board, the progression of each issue can be tracked and displayed. 
-
-
-<a name="2/2"></a>
+<a name="2.2"></a>
 ## 2.2 Roadmaps
-
-As mentioned in "important termninology", roadmaps are essential for project management. Roadmaps help paint a picture by allowing users to provide visual aid in order to plan large portions of the project out. 
 
 <a name="2.3"></a>
 ## 2.3 Task Management
-
-
 
 <a name="2.4"></a>
 ## 2.4 Reporting Bugs
@@ -119,6 +107,9 @@ As mentioned in "important termninology", roadmaps are essential for project man
 
 <a name="3.1"></a>
 ## 3.1 Bug Ticket Creation
+
+<a name="3.2"></a>
+## 3.2 Updating Task Status
 
 --- 
 
