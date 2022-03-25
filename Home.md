@@ -2,7 +2,7 @@
 ***
 Welcome to the Truly Integrated Computing and Fathom 7 Digital Studios Combined Company Wiki!
 
-## Employee Handbook(for reference)
+## Employee Handbook
 * [Practical Studio Information](https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/wiki/Practical-Studio-Information)
 * [Company Strategic Documents](https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/wiki/Company-Strategic-Documents)
 * [Dress Code](https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/wiki/Dress-Code)
@@ -12,7 +12,7 @@ Welcome to the Truly Integrated Computing and Fathom 7 Digital Studios Combined 
 * [Management Structure](https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/wiki/Management-Structures)
 * [Employee Org Chart](https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/wiki/Employee-Org-Chart)
 
-## Guidelines(meat and potatoes of onboarding)
+## Guidelines
 * [Resource Setup](https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/wiki/Resource-Setup)
 * [Key Operations Overview](https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/wiki/Key-Operations-Overview)
 * [Repository Guidelines](https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/wiki/Repository-Guidelines) 
@@ -20,17 +20,18 @@ Welcome to the Truly Integrated Computing and Fathom 7 Digital Studios Combined 
 * [Pull Request Guidelines](https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/wiki/Repository-Guidelines)
 * [Issue Submission Guidelines](https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/wiki/Repository-Guidelines)
 
-## Fathom7(specific Fathom7 resources)
+## Fathom7
 * [F7 Style Guidelines](https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/wiki/F7-Engine-Style-Guide)
-
-## TICS(specific TICS resources)
-* Example 
-
-## General(for articles on common issues)
-* [General Software Engineering Information](https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/wiki/Repository-Guidelines)
-* [General Git Information](https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/wiki/Git-Knowledgebase)
 * [Unreal Specific Articles](https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/wiki/Unreal-Knowledgebase)
 * [Unity Specific Articles](https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/wiki/Unity-Knowledgebase)
 * [Mobile Game Specific Articles]()
 * [XR Specific Articles]()
+
+## TICS
+* [TICS Style Guidelines](https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/wiki/TICS-Style-Guidelines)
+
+## General
+* [General Software Engineering Information](https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/wiki/Repository-Guidelines)
+* [General Git Information](https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/wiki/Git-Knowledgebase)
+
 
