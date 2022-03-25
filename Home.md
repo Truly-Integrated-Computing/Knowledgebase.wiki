@@ -1,6 +1,6 @@
-[[https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/blob/main/images/F7ds_Horizontal_Inverted_Transparent.png|alt=F7-Logo]]
+
 ***
-Welcome to the F7-Style-Guide wiki!
+Welcome to the Truly Integrated Computing and Fathom 7 Digital Studios Combined Company Wiki!
 
 ## Employee Handbook(for reference)
 * [Practical Studio Information](https://github.com/Truly-Integrated-Computing/F7-Knowledgebase/wiki/Practical-Studio-Information)
