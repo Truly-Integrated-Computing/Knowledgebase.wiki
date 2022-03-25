@@ -1,11 +1,8 @@
 ## Tech Stacks
 
-## The F7/TICS Wiki
-
-## Style Guide
-
 ## Agile
 ### Agile Introduction
+### Agile Manifesto
 ### 12 Pillars of Agile
 ### User Stories
 ### INVEST Principle
