@@ -442,12 +442,120 @@ Don't:
 
 # Jira
 ## Jira 101
+Jira will turn your dev team into one of the most productive in your industry. Want proof? It’s trusted by 65,000+ organizations worldwide, including innovative leaders like Cisco, Square, Spotify, eBay, and Airbnb.
+
+In addition to project management, Jira is also known for its bug tracking functionality. That’s one of the many reasons why this tool is popular amongst software development teams. 
+
+![Jira Intro Screen](https://ceblog.s3.amazonaws.com/wp-content/uploads/2021/01/12222707/image1-12-1536x844.png)
+
+Compared to other agile project management solutions for IT teams and developers, Jira is second to none. Recently, Jira has attempted to pivot some of its products for all types of teams and organizations. This includes project management solutions for marketing, operations, HR, finance, legal, and other use cases. 
+
+But the project management and issue tracking solutions for software developers remain Jira’s top software offering. We recommend Jira for technical-minded project teams.
+
+### Jira Software
+This is the project management and issue tracking solution that makes project management a breeze. When most people refer to “Jira” they’re referring to Jira Software, even though there are several other Jira products.
+
+![Jira Board View](https://ceblog.s3.amazonaws.com/wp-content/uploads/2021/01/12222652/image6-8.png)
+
+Again, this solution is designed specifically for agile software development teams. It helps agile teams plan sprints, allocate tasks, and prioritize work with total transparency and team visibility.
+
+Most team members will spend the majority of their time on the Kanban and scrum boards. However, the issue tracking functionality will likely be a close second. 
+
+Jira Software makes it easy for development teams to plan, track, and manage releases of software versions. Project managers love Jira’s total transparency and custom reporting options. The customized workflow tools help teams improve efficiencies at every level as well. 
+
+Here are some of Jira Software’s top features and highlights at-a-glance:
+
+* Scrum and Kanban boards
+* Bug and issue tracking
+* 3,000+ app integrations
+* Agile reporting
+* Custom workflows
+* Roadmaps
+* Advanced permissions
+* Project roles and project archiving
+* Audit logs
+
+Overall, Jira Software is the gold standard in the world of agile project management for software development teams. There’s really nothing else on the market today that comes close. But for non-technical users and general project management, Jira Software will be too complicated to accommodate those needs. There are better solutions out there for use cases other than software development.
+
+### Jira: The Pros and Cons
+
+#### Pros
+
+* **Powerful Agile Tools:** Jira is built for agile and Scrum project management. The software comes with scrum boards and Kanban boards so teams can visualize workflows and see the progress of tasks in real-time. It’s easy for managers to understand which tasks are doing well and which ones are delayed. Jira supports agile sprints and multiple project views, like user stories and story points. 
+
+* **Bug Tracking and Issue Management:** Atlassian initially developed Jira to track bugs in software projects. This functionality remains a core component of Jira’s project management solution today. The tool makes it easy for developers to locate, track, and record bugs within the software. All bugs and issues can be viewed in the backlog. With all issues in a single view, Jira makes it easy for teams to prioritize which bugs should be addressed first.
+
+* **Fantastic Reporting:** The software comes out-of-the-box with 12+ reports. These allow managers to gain actionable insights into their team’s performance in real-time. Burndown charts, sprint reports, velocity charts, version reports, burnup charts, and cumulative flow diagrams are just a handful of examples of the agile reports offered by Jira.
+
+* **Highly Customizable:** Custom workflows allow teams to create a visual representation of their processes. This helps improve accountability and transparency throughout a project. Aside from the workflows, other areas of Jira, like reports and scrum boards, can be fully customized as well. Developers can even use Jira to create custom filters using JQL (Jira Query Language). Jira integrates with 3,000+ third-party apps, so teams can truly extend the software’s functionality. 
+
+* **Supports Multiple Use Cases:** Jira is definitely geared toward software development teams. But with that said, there are some versions of Jira designed to support other departments in an organization. Marketing teams can use this software to plan complex product launches and large-scale events. Human resources teams can create custom workflows to improve their hiring and onboarding process. The software can even be used to measure operational performance. Jira has an extensive list of product offerings, covering everything from agile project management to ITSM. 
+
+* **Safe and Secure:** In today’s day and age, data security can’t be overlooked. Jira allows admins to create custom roles for team members with full control over who has access to what. The software is compliant with GDPR, PCI DSS, ISO/IEC 27001, ISO/IEC 27018, SOC 2, SOC 3, and more. All data is encrypted using TLS 1.2+, and servers containing user data use AES 256 encryption.
+
+#### Cons
+* **Designed for Technical Users:** Non-technical users will likely struggle with Jira. It doesn’t have the friendliest user interface, and the setup can be a bit challenging. Developers and software engineers won’t have any problems here, but the average person will find Jira confusing. 
+
+* **Limited Collaboration Tools:** Aside from the scrum and Kanban boards, Jira doesn’t really support team collaboration. You can always integrate Jira with a third-party app like Slack or another collaborative tool, but the software is limited out of the box. Atlassian offers other solutions for collaboration, such as Confluence and Trello. 
+
+* **No Timeline Views:** Lots of project management software comes with a Gantt chart or timeline view. Jira does not. Timelines are useful for seeing which tasks and subtasks are connected with one another. With a timeline view, project managers can adjust schedules if a problem arises in one task that will impact others. To get this type of functionality, you’d have to get a separate Gantt chart app and connect it to Jira through the Atlassian marketplace.
+
 ## Jira 102
-## Why Jira?
-## Jira Use Cases
-## Getting Started as a Jira User
-## Why Software Meshes with Jira
-## Agile Development Through Jira
+
+### Getting Started with Jira* 
+*This process is subject to change
+
+#### Step 1 - Find your issue
+Typically, your Development Manager will have already created a Scrum or Kanban project, and populated the backlog with issues. There are a number of ways to navigate around your project, but the easiest way to view information is by using boards. A board displays issues from one or more projects – it gives you a flexible way of viewing, managing, and reviewing your work. In this step, we describe how you would typically find an issue to work on, in the active sprint of the board of a Scrum project.
+
+1. Select **Boards** from the top menu, and then select a board from the drop-down list.
+2. Select **Active sprints** to see the issues in the sprint of the selected board. 
+3. Issues are represented by issue cards in the Active sprints of your board. The cards show quick reference information, like issue keys, assignees, and descriptions. Locate the top card in the **To Do** column and drag it to the **In Progress** column. By doing this, you are actually moving to assign the issue to yourself, and start working on it.
+
+#### Step 2 - Work on an issue
+
+By moving an issue to In Progress, you are indicating that work has started on it. At this stage, you will need to assign it to yourself, so that everyone knows who is working on it. You may also want to add some technical details about the issue – it's helpful for your teammates to know as much information as possible about the issues you're working on.
+
+![Jira In Progress](https://confluence.atlassian.com/jirasoftwareserver/files/938845161/966063454/1/1549883633741/tut2_board1.png)
+
+1. In the **Active sprints** of your board, select the issue in the **In Progress** column. The issue is displayed in the Issue Detail view.
+2. In the Issue Detail view, select **Edit** from the 'cog' drop-down. The 'Edit Issue' dialog will be displayed.
+3. If the issue is not assigned to you yet, type your name in the **Assignee** field.
+4. Add some technical details about the issue as necessary.
+Note, you may want to specify a component or a version (if components and versions have been configured for your project), or add attachments as needed, etc.
+5. When you're done adding technical details, click the **Update** button.
+
+#### Step 3 - Create a branch
+After assigning an issue to yourself and entering technical details about the issue, you're ready to do some coding. It is recommended that you create a branch when you start working on an issue. This way, you'll have your own stream of work that won't interfere with the rest of the team's work. It also ensures that your changes get reviewed before being merged back into the master branch.
+
+Before creating a branch, you should already know how to use branches in GitKraken.
+
+1. Select the issue for which you want to create a branch.
+2. In the Issue Detail view, locate the **Development** panel, and click **Create branch**. The Create branch dialog will be displayed.
+3. Include the issue key in the branch name. 
+4. Enter other details for the branch as necessary.
+5. Click the **Create branch** button. Your branch will be created in your source repository.
+
+![Create Branch](https://i.imgur.com/Ghw5fPF.png)
+
+#### Step 4 - Start coding/working
+Implement code, art, fixes as necessary. Update your task in Jira with screenshots and important details as you work(where applicable)
+
+#### Step 5 - Send your work for review
+
+***For programmers***
+Move your task to **For Review**. Create a pull request for your feature/fix branch.
+
+![Jira Development](https://wac-cdn.atlassian.com/dam/jcr:f79ec55e-02d6-42ad-a994-fcce2cd1dab1/dev-tools-ticketview.png?cdnVersion=282)
+
+#### Step 6 - Complete work
+Once your work/pull request is approved...
+
+Move your task to **Deployed**
+
+# Additonal Reading for Jira and Agile
+[Software Development](https://www.atlassian.com/software-development)
+[Agile Development](https://www.atlassian.com/agile/software-development)
 
 # GitHub
 ## GitHub 101
