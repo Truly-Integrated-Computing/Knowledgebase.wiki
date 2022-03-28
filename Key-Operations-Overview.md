@@ -20,6 +20,8 @@ One thing that separates Agile from other approaches to software development is 
 
 There’s a big focus in the Agile software development community on collaboration and the self-organizing team.
 
+![Agile vs Traditional](https://www.apm.org.uk/media/40973/what-is-agile-project-management.png?width=1049&height=525)
+
 That doesn’t mean that there aren’t managers. It means that teams have the ability to figure out how they’re going to approach things on their own.
 
 It means that those teams are cross-functional. Those teams don’t have to have specific roles involved so much as that when you get the team together, you make sure that you have all the right skill sets on the team.
@@ -27,6 +29,7 @@ It means that those teams are cross-functional. Those teams don’t have to have
 There still is a place for managers. Managers make sure team members have, or obtain, the right skill sets. Managers provide the environment that allows the team to be successful. Managers mostly step back and let their team figure out how they are going to deliver products, but they step in when the teams try but are unable to resolve issues.
 
 When most teams and organizations start doing Agile development, they focus on the practices that help with collaboration and organizing the work, which is great. However, another key set of practices that are not as frequently followed but should be are specific technical practices that directly deal with developing software in a way that helps your team deal with uncertainty. Those technical practices are essential and something you shouldn’t overlook.
+
 ### Agile is a Mindset
 Ultimately, Agile is a mindset informed by the Agile Manifesto’s values and principles. Those values and principles provide guidance on how to create and respond to change and how to deal with uncertainty.
 
@@ -36,6 +39,7 @@ When you face uncertainty, try something you think might work, get feedback, and
 
 Keep the values and principles in mind when you do this. Let your context guide which frameworks, practices, and techniques you use to collaborate with your team and deliver value to your customers.
 ### What are Agile Methodologies?
+
 If Agile is a mindset, then what does that say about the idea of Agile methodologies? To answer this question, you may find it helpful to have a clear definition of methodology.
 
 Alistair Cockburn suggested that a methodology is the set of conventions that a team agrees to follow. That means that each team will have its own methodology, which will be different in either small or large ways from every other team’s methodology.
@@ -43,6 +47,10 @@ Alistair Cockburn suggested that a methodology is the set of conventions that a 
 So Agile methodologies are the conventions that a team chooses to follow in a way that follows Agile values and principles.
 
 “Wait,” you’re probably saying, “I thought Scrum and XP were Agile methodologies.” Alistair applied the term framework to those concepts. They certainly were born from a single team’s methodology, but they became frameworks when they were generalized to be used by other teams. Those frameworks help inform where a team starts with their methodology, but they shouldn’t be the team’s methodology. The team will always need to adapt its use of a framework to fit properly in its context.
+
+An example
+![Agile Methodology](https://hygger.io/guides/wp-content/uploads/2021/04/what-is-agile-1024x614.jpg)
+
 ### What about Agile Project Management or Agile Business Analysis?
 As Agile Software Development became more popular, people involved with software development activities but who didn’t personally develop software looked for some way to figure out how these Agile ideas applied in their line of work.
 
@@ -90,18 +98,18 @@ Through this work we have come to value:
 "That is, while there is value in the items on the right, we value the items on the left more."
 
 ## 12 Pillars of Agile
-### ***1.* Our highest priority is to satisfy the customer through early and continuous delivery of valuable software.**
-### ***2.* Welcome changing requirements, even late in development. Agile processes harness change for the customer’s competitive advantage.**
-### ***3.* Deliver working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale.**
-### ***4.* Business people and developers must work together daily throughout the project.**
-### ***5.* Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done.**
-### ***6.* The most efficient and effective method of conveying information to and within a development team is face-to-face conversation.**
-### ***7.* Working software is the primary measure of progress.**
-### ***8.* Agile processes promote sustainable development. The sponsors, developers, and users should be able to maintain a constant pace indefinitely.**
-### ***9.* Continuous attention to technical excellence and good design enhances agility.**
-### ***10.* Simplicity–the art of maximizing the amount of work not done–is essential.**
-### ***11.* The best architectures, requirements, and designs emerge from self-organizing teams.**
-### ***12.* At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly..**
+### **1.** Our highest priority is to satisfy the customer through early and continuous delivery of valuable software.
+### **2.** Welcome changing requirements, even late in development. Agile processes harness change for the customer’s competitive advantage.
+### **3.** Deliver working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale.
+### **4.** Business people and developers must work together daily throughout the project.
+### **5.** Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done.
+### **6.** The most efficient and effective method of conveying information to and within a development team is face-to-face conversation.
+### **7.** Working software is the primary measure of progress.
+### **8.** Agile processes promote sustainable development. The sponsors, developers, and users should be able to maintain a constant pace indefinitely.
+### **9.** Continuous attention to technical excellence and good design enhances agility.
+### **10.** Simplicity–the art of maximizing the amount of work not done–is essential.
+### **11.** The best architectures, requirements, and designs emerge from self-organizing teams.
+### **12.** At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly.
 
 ## User Stories
 #### What is it?
@@ -131,6 +139,8 @@ The most important part of the user story is a goal. The goals are actions that 
 
 Let’s expand on the reasons why we should pay attention to user stories.
 
+![Agile Stories Graphic](https://www.adcisolutions.com/sites/default/files/styles/scale_w770/public/2019-05/why-write-user-stories.png.webp?itok=wyGQ27X5)
+
 ### What do we write stories for?
 As was said before user stories are a list of product functions. If a client doesn’t know exactly how a product should work, the user stories are to help to comprehend. If the client has an idea of the product’s work and the list of specs, a development team must anyway hold a meeting regarding a vision of the product. The client and the team should be on the same page about goals of product development and ways of achieving these goals. Otherwise, misunderstanding can happen and a developer will create a feature nobody actually needs. Time loss, budget loss.
 
@@ -158,7 +168,9 @@ A user story answers the following questions:
 2. does what?
 3. does it get what?
    
-The formula for the good user story looks like: “I am as a user (role) want to (action) in order to (goal)”.
+The formula for the good user story looks like: “As a (user) I want to (goal) in order to (benefit)”.
+
+![User Story](https://assets.justinmind.com/wp-content/webp-express/webp-images/uploads/2020/09/user-story-examples-easy-agile.png.webp)
 
 Bear in mind, that there could be several roles and then you have to write the user story for all the roles separately. Let’s imagine a situation when somebody wants to fill in the contact form. It is a user with an account we have one story, and if it’s an anonymous user - the story is different.
 
@@ -198,18 +210,13 @@ The acceptance criteria here would be a possibility to fill in and send the cont
 5. Making approximations about a target audience. 
 
 ## INVEST Principle
-**As a <user\> I want <function\> so that <value\>.**
+**As a <user\> I want <goal\> so that <benefit\>.**
 
 Above is a very simple user story template.  How can something so simple be so hard to get right?  User stories make up the heart of agile development.  They are the primary input to the team.  The team takes the user stories and creates product increments based on completing those stories.  Unfortunately, getting user stories “right” is difficult to do right away.  The Product Owner (or other product facing role) needs to learn how to create user stories which meet the needs of the team.  This is a skill which can be learned over time, but I’m about to save you a bit of learning curve.
 
 In order to create good user stories, start by remembering to INVEST in good user stories.  INVEST is an acronym which encompasses the following concepts which make up a good user story:
 
-* Independent
-* Negotiable
-* Valuable
-* Estimable
-* Small
-* Testable
+![INVEST Graphic](http://gorillalogic.com/wp-content/uploads/2016/04/IndependentNegotiableValuableEstimatableSizedTestable-1-1.png)
   
 Let’s cover each of them with a simple explanation.
 
@@ -222,10 +229,10 @@ A story is not a contract.  A story IS an invitation to a conversation.  The sto
 #### Valuable  
 If a story does not have discernable value it should not be done.  Period.  Hopefully user stories are being prioritized in the backlog according to business value, so this should be obvious.  Some people say each story should be valuable to the customer or user.  I don’t like that way of thinking because business value encompasses more than just customer or user facing value.  It includes internal value which is useful for things which are normally called “non-functional requirements” or something similar.  I prefer to say the story has value to the “user” in the user story.  In this way it is clear who is to be satisfied.  Finally, remember the “so that <value>” clause of the user story.  It is there for a reason – it is the exact value we are trying to deliver by completing the story!
 
-#### Estimable  
+#### Estimatable  
 A story has to be able to be estimated or sized so it can be properly prioritized.  A value with high value but extremely lengthy development time may not be the highest priority item because of the length of time to develop it.  What happens if a story can’t be estimated?  You can split the story and perhaps gain more clarity.  Sometimes splitting a story doesn’t help though.  If this situation occurs it may be necessary to do some research about the story first.  Please, please, please timebox the research!  If you do not, it will take all available time thereby depriving the product of something else which could have been done instead.
 
-#### Small  
+#### Sized  
 Obviously stories are small chunks of work, but how small should they be?  The answer depends on the team and the methodology being used.  I teach agile and suggest two week iterations which allow for user stories to average 3-4 days of work – TOTAL!  This includes all work to get the story to a “done” state.  Also remember not to goldplate user stories.  You should do the simplest thing that works – then stop!
 
 #### Testable  
@@ -277,16 +284,159 @@ To estimate the answer, Fibonacci introduced an exponential sequence of numbers,
 0, 1, 2, 3, 5, 8, 13, 21… 
 
 ### Why the Fibonacci Sequence is used in Agile
+The Fibonacci sequence is found in many different disciplines and in nature. For example, it has been used to describe plant life growth, estimate population increases over a specified timeframe, model virus breakouts, and predict the behavior of financial markets. 
 
-**Stopping Here For Now**
+But what does this long string of numbers have to do with Agile planning?
+
+Essentially, the Agile Fibonacci scale gives teams a more realistic way to approach estimates using story points. **Story points are used to represent the size, complexity, and effort needed for completing or implementing a user story. Each story point is assigned a number from the Fibonacci scale. The higher the number, the more complex the story point, and presumably, the amount of effort it will take to complete.**
+
+As discussed previously, estimates can often be inaccurate—and that happens because people tend to be overly optimistic. 
+
+For example, instead of making an estimate based on a similar project we completed in the past, we believe we can get it done faster because we are more experienced and we are sure that this time there won’t be any problems that cause delays.
+
+Because the Agile Fibonacci Scale is exponential rather than linear, it helps teams to be more realistic when looking at larger, more complex tasks.
+
+To help you understand why the exponential nature of the Fibonacci series is helpful, we’ll paraphrase an analogy used by Mike Cohn, one of the founders of the Scrum Alliance:
+
+
+>Imagine holding a one-pound weight in one hand and a two-pound weight in the other. Without looking, you are likely able to determine which is which because the 2-pound weight is noticeably heavier—the two-pound weight is 100% heavier than the 1-pound weight).
+>
+>If you were to hold a 20-pound weight and a 21-pound weight, it is harder to determine which is heavier because the difference between the weights is not that significant—the 21-pound weight is only 5% heavier.
+
+Each number in the Fibonacci scale is exponentially larger (by about 60%) than the previous number. Teams can more easily recognize the differences and define the complexity of each story point.
 
 ### How to use the Fibonacci scale in Agile
+Many Agile teams use the planning poker technique for estimating story points. 
+
+This technique involves card decks with Fibonacci numbers starting with zero (0, 1, 2, 3, 5, 8, 13, 21, etc.) or a modified version of the sequence (0, .05, 1, 2, 3, 5, 8, 13, 20, 40, 100). Your team can use any number sequence with a fixed ratio (e.g., 1, 2, 4, 8, etc.) as long as the team understands and agrees with what the ratios mean.
+
+Each member of the estimation team, aside from the moderator, needs their own deck of cards, and the planning poker technique proceeds with these steps: 
+
+1. The product owner gives the team an overview of a user story.
+2. The team is given time to discuss and ask questions to get a better understanding of risks and assumptions. Team members should not mention any estimation numbers so that estimates are not biased. The moderator should record a summary of the discussion and can use a timer to limit the discussion time.
+3. Each team member chooses a card to represent their estimate of the story and places it facedown on the table.
+4. Team members turn over their cards simultaneously. 
+   - If everybody selects the same number, you’re done. That number is used for the estimate, and you can move on to the next story.
+   - Individuals who have selected numbers that are significantly higher or lower than other numbers are given time to justify their estimates. For example, the task may be simple for a developer to complete (such as adding a field to a form), but that simple addition could turn out to be more complex for testers later. 
+5. The process repeats from step 3 until the team reaches a consensus.
+6. The next user story is introduced for estimation and the entire process repeats.
+
+![Fibonacci Graph](https://cdn-cashy-static-assets.lucidchart.com/marketing/blog/2020Q3/fibonacci-scale-agile/Fibonacci-scale.png)
 
 ### Benefits of using Fibonacci Agile estimation
 
+When using the Fibonacci scale in Agile settings, your team can experience the following benefits
+
+#### Involve the whole team
+
+It is important that every member of the development team is included in the Agile estimation process. Each member gives a different perspective that helps to hone in on a more accurate and realistic estimation of the work required to complete a user story.
+
+For example, before declaring that building a web page should only take four hours to complete, you’ll want to get input from UX, design, development, and quality assurance.
+
+#### Establish a scale for comparing story point complexity
+
+Assigning story points with linear numbers makes it difficult to determine how much weight each story point should carry.
+
+For example, you can reasonably estimate that a story point assigned the number two is twice as complex as a story point assigned the number one. But, how much more complex is a number 12 compared to a number 11?
+
+The exponential nature of the Fibonacci Scale makes it easy for the entire team to understand what the assigned numbers mean.
+
+For example, a 1 could mean that complexity is minimal, and the story point can be delivered quickly (within an hour). Several of these tasks can be completed in a day. A 13 means the story point is very complex and could take weeks to complete.
+
+#### Increase the accuracy of estimates
+
+By assigning story points higher numbers, it forces the team to realistically look at the complexity and effort required to complete the task, which can lead to more accurate estimates.
 
 ## Difference Between Epics, Stories and Tasks
+
+### Epic
+
+Something so big it probably won't fit into a sprint, is not clearly understood in terms of customer requirements and should be broken down into stories. T-shirt sizing is a common way to size epics. Another way is to say we think it could take X to Y iterations to do this work. Epics are usually defined during initial product roadmapping and decomposed into stories in the product backlog as more is learned.
+
+### Story
+
+Something actionable and small enough to fit in a sprint. These are story pointed and defined using INVEST criteria. Stories should deliver a vertical slice of functionality to the customer that is valuable and complete by the end of an iteration. Stories are usually created throughout product development, more so leading up to iteration planning and also during higher level product roadmapping.
+
+### Tasks
+
+Decomposed parts of a story that get into HOW the story will be completed. Tasks can be hour estimated if desired. Tasks are usually defined by the people doing the work (developers, QA, etc), whereas stories and epics are generally created by the customer or the product owner representing the customer. Tasks are created within the bounds of an iteration because they are short-lived. There is very little value is tasking out stories that won't be worked on in the upcoming iteration.
+
+### Example
+
+A Product Owner puts an epic on the backlog that says: "Simple website for the HR department".
+
+As it approaches the top of the backlog they break it down in to stories that include:
+
+>As an employee I want to see the latest news from HR so that I am informed of what is going on.
+>
+>As an employee I want to know the contact names of all the people in HR so that I know who to phone/email when I have a question.
+>
+>As an employee I want to have access to HR policy documents so that I can be sure I am following policy.
+
+The Product Owner talks the team through these stories and describes how they see this information being displayed on the home page of the site.
+
+The team takes the first story and breaks it down in to tasks:
+
+>Create a basic home page layout
+>
+>Make a CSS that follows the company style guide
+>
+>Make the news story list update from a file that can be edited by the HR team
+>
+>etc.
+
 ## What and Why we 'Sprint'
+
+### What are sprints?
+
+A sprint is a short, time-boxed period when a scrum team works to complete a set amount of work. Sprints are at the very heart of scrum and agile methodologies, and getting sprints right will help your agile team ship better software with fewer headaches.  
+
+“With scrum, a product is built in a series of iterations called sprints that break down big, complex projects into bite-sized pieces," said Megan Cook, Group Product Manager for Jira Software at Atlassian. 
+
+Many associate scrum sprints with agile software development, so much so that scrum and agile are often thought to be the same thing. They’re not. Agile is a set of principles and scrum is a framework for getting stuff done.  
+
+The many similarities between agile values and scrum processes lead to a fair association. Sprints help teams follow the agile principle of "delivering working software frequently," as well as live the agile value of "responding to change over following a plan." The scrum values of transparency, inspection, and adaptation are complementary to agile and central to the concept of sprints.
+
+
+### How to plan and execute scrum sprints
+
+![Scrum Sprint Graphic](https://wac-cdn.atlassian.com/dam/jcr:14abbbfb-5870-4c24-8b26-c5a56b25de59/scrum_process_atlassian.svg?cdnVersion=282)
+
+The scrum folks really did think of everything. In order to plan your upcoming sprint, you use the sprint planning meeting! Sprint planning is a collaborative event where the team answers two basic questions: What work can get done in this sprint and how will the chosen work get done?
+
+Choosing the right work items for a sprint is a collaborative effort between the product owner, scrum master, and development team. The product owner discusses the objective that the sprint should achieve and the product backlog items that, upon completion, would achieve the sprint goal.
+
+The team then creates a plan for how they will build the backlog items and get them “Done” before the end of the sprint. The work items chosen and the plan for how to get them done is called the sprint backlog. By the end of sprint planning the team is ready to start work on the sprint backlog, taking items from the backlog, to “In-progress,” and “Done."
+
+During a sprint, the team checks in during the daily scrum, or standup, about how the work is progressing. The goal of this meeting is to surface any blockers and challenges that would impact the teams ability to deliver the sprint goal.
+
+After a sprint, the team demonstrates what they’ve completed during the sprint review. This is your team’s opportunity to showcase their work to stakeholders and teammates before it hits production.
+
+Round out your sprint cycle with my favorite meeting, the sprint retrospective. This is your teams opportunity to identify areas of improvement for the next sprint. With that, you’re ready to start your next sprint cycle. Onward!
+
+### Do's and Don'ts
+
+Even with the basics down, most teams will stumble as they start to run sprints. Megan Cook rounds out this discussion with some Do's and Don’ts she's picked up over the years. 
+
+Do:
+
+* Make sure the team sets and understands the sprint goal and how success will be measured. This is the key to keeping everyone aligned and moving forward toward a common destination.
+* Do ensure you have a well-groomed backlog with your priorities and dependencies in order. This can be a big challenge that could derail the process if it’s not properly managed.
+* Ensure you have a good understanding of velocity, and that it reflects things like leave and team meetings.
+* Do use the sprint planning meeting to flesh out intimate details of the work that needs to get done. Encourage team members to sketch out tasks for all stories, bugs, and tasks that come into the sprint.
+* Leave out work where you won’t be able to get the dependencies done, like work from another team, designs, and legal sign-off.
+* Finally, once a decision or plan is made, make sure someone captures that information in your project management or collaboration tool, like your Jira tickets. That way, both the decision and the rationale are easy for everyone to see later.
+
+While you’re working on being a scrum all-star with these “do’s,” watch out for a few red flags too:
+
+Don't:
+
+* Don’t pull in too many stories, overestimate velocity, or pull in tasks that can’t be completed in the sprint. You don’t want to set yourself or your team up for failure.
+* Don’t forget about quality or technical debt. Make sure to budget time for QA and non-feature work, like bugs and engineering health.
+* Don’t let the team have a fuzzy view of what's in the sprint. Nail it down, and don’t focus so much on moving fast that you forget to make sure everyone’s moving in the same direction.
+* Also, don’t take on a large amount of unknown or high-risk work. Break down stories that are large or have high uncertainty, and don't be afraid to leave some of that work for the next sprint.
+* If you hear concerns from the team, whether it’s about velocity, low-certainty work, or work they think is bigger than what they estimated, don’t ignore it. Address the issue, and recalibrate when necessary.
+
 ## Standups, Reviews, Constant Communication
 ## What does that mean for how we operate?
 
