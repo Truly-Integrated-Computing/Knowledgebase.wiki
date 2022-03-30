@@ -1,7 +1,31 @@
-# Tech Stacks
+## Table of Contents
+<a name="toc"></a>
+## Table of Contents
 
+
+  
+ 1. #### [Agile](#1)
+      * [Agile Introduction](#1.1)
+      * [The Agile Manifesto](#1.2)
+      * [The 12 Pillars of Agile](#1.3)
+      * [User Stories](#1.4)
+      * [INVEST Principle](#1.5)
+      * [Story Points](#1.6)
+      * [Fibonacci Series](#1.7)
+      * [Difference Between Epics, Stories and Tasks](#1.8)
+      * [What and Why we 'Sprint'](#1.9)
+ 2. #### [Jira](#2)
+      * [Jira 101](#2.1)
+      * [Jira 102](#2.2)
+      * [Additional Reading for Agile and Jira](#2.3)
+ 3. #### [GitHub/GitKraken](#3)
+      * [GitHub/GitKraken 101](#3.1)
+      * [GitHubFlow](#3.2)
+      * [GitFlow](#3.3)
+
+<a name="1"></a>
 # Agile
-
+<a name="1.1"></a>
 ## Agile Introduction
 ### What is Agile?
 Agile is the ability to create and respond to change. It is a way of dealing with, and ultimately succeeding in, an uncertain and turbulent environment.
@@ -21,6 +45,8 @@ One thing that separates Agile from other approaches to software development is 
 There’s a big focus in the Agile software development community on collaboration and the self-organizing team.
 
 ![Agile vs Traditional](https://www.apm.org.uk/media/40973/what-is-agile-project-management.png?width=1049&height=525)
+
+[Image Credits](https://www.apm.org.uk/resources/find-a-resource/agile-project-management/)
 
 That doesn’t mean that there aren’t managers. It means that teams have the ability to figure out how they’re going to approach things on their own.
 
@@ -49,7 +75,9 @@ So Agile methodologies are the conventions that a team chooses to follow in a wa
 “Wait,” you’re probably saying, “I thought Scrum and XP were Agile methodologies.” Alistair applied the term framework to those concepts. They certainly were born from a single team’s methodology, but they became frameworks when they were generalized to be used by other teams. Those frameworks help inform where a team starts with their methodology, but they shouldn’t be the team’s methodology. The team will always need to adapt its use of a framework to fit properly in its context.
 
 An example
-![Agile Methodology](https://hygger.io/guides/wp-content/uploads/2021/04/what-is-agile-1024x614.jpg)
+![Scrum](https://web-static.wrike.com/professional-services-guide/uploads/scrum-guide/92025823-45d4-4b1c-bcef-6dffd4727344/scrum-cycle-resized.png?auto=compress%2Cformat&dpr=1&fit=min&fm=jpg&q=60&rect=0%2C0%2C1058%2C597)
+[Image Credits](https://www.wrike.com/scrum-guide/scrum-sprints/)
+
 
 ### What about Agile Project Management or Agile Business Analysis?
 As Agile Software Development became more popular, people involved with software development activities but who didn’t personally develop software looked for some way to figure out how these Agile ideas applied in their line of work.
@@ -83,6 +111,9 @@ Agile projects are iterative insofar as they intentionally allow for “repeatin
 #### Milestone Retrospective
 Once a project has been underway for some time, or at the end of the project, all of the team’s permanent members (not just the developers) invests from one to three days in a detailed analysis of the project’s significant events.
 
+[Credit For This Section](https://www.agilealliance.org/agile101/)
+
+<a name="1.2"></a>
 ## The Agile Manifesto
 "We are uncovering better ways of developing software by doing it and helping others do it."
 Through this work we have come to value:
@@ -97,7 +128,10 @@ Through this work we have come to value:
 
 "That is, while there is value in the items on the right, we value the items on the left more."
 
-## 12 Pillars of Agile
+[Credit For This Section](https://www.agilealliance.org/agile101/the-agile-manifesto/)
+
+<a name="1.3"></a>
+## The 12 Pillars of Agile
 ### **1.** Our highest priority is to satisfy the customer through early and continuous delivery of valuable software.
 ### **2.** Welcome changing requirements, even late in development. Agile processes harness change for the customer’s competitive advantage.
 ### **3.** Deliver working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale.
@@ -111,6 +145,9 @@ Through this work we have come to value:
 ### **11.** The best architectures, requirements, and designs emerge from self-organizing teams.
 ### **12.** At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly.
 
+[Credit For This Section](https://www.agilealliance.org/agile101/12-principles-behind-the-agile-manifesto/)
+
+<a name="1.4"></a>
 ## User Stories
 #### What is it?
 User stories are the list of functions that a product does, whether it is a mobile app or a website. User stories are one of the main methods of control in Agile, for example, Extreme Programming (XP) features such processes as continuous planning (from Scrum) and customer involvement that are the necessary parts of user stories creation.
@@ -140,6 +177,7 @@ The most important part of the user story is a goal. The goals are actions that 
 Let’s expand on the reasons why we should pay attention to user stories.
 
 ![Agile Stories Graphic](https://www.adcisolutions.com/sites/default/files/styles/scale_w770/public/2019-05/why-write-user-stories.png.webp?itok=wyGQ27X5)
+[Image Credits](https://www.adcisolutions.com/knowledge/why-write-user-stories)
 
 ### What do we write stories for?
 As was said before user stories are a list of product functions. If a client doesn’t know exactly how a product should work, the user stories are to help to comprehend. If the client has an idea of the product’s work and the list of specs, a development team must anyway hold a meeting regarding a vision of the product. The client and the team should be on the same page about goals of product development and ways of achieving these goals. Otherwise, misunderstanding can happen and a developer will create a feature nobody actually needs. Time loss, budget loss.
@@ -171,6 +209,7 @@ A user story answers the following questions:
 The formula for the good user story looks like: “As a (user) I want to (goal) in order to (benefit)”.
 
 ![User Story](https://assets.justinmind.com/wp-content/webp-express/webp-images/uploads/2020/09/user-story-examples-easy-agile.png.webp)
+[Image Credits](https://www.justinmind.com/blog/user-story-examples/)
 
 Bear in mind, that there could be several roles and then you have to write the user story for all the roles separately. Let’s imagine a situation when somebody wants to fill in the contact form. It is a user with an account we have one story, and if it’s an anonymous user - the story is different.
 
@@ -209,6 +248,9 @@ The acceptance criteria here would be a possibility to fill in and send the cont
 4. Including technical requirements.
 5. Making approximations about a target audience. 
 
+[Credit For This Section](https://www.adcisolutions.com/knowledge/why-write-user-stories)
+
+<a name="1.5"></a>
 ## INVEST Principle
 **As a <user\> I want <goal\> so that <benefit\>.**
 
@@ -217,6 +259,7 @@ Above is a very simple user story template.  How can something so simple be so h
 In order to create good user stories, start by remembering to INVEST in good user stories.  INVEST is an acronym which encompasses the following concepts which make up a good user story:
 
 ![INVEST Graphic](http://gorillalogic.com/wp-content/uploads/2016/04/IndependentNegotiableValuableEstimatableSizedTestable-1-1.png)
+[Image Credits](https://gorillalogic.com/blog/write-better-user-stories-with-the-invest-mnemonic/)
   
 Let’s cover each of them with a simple explanation.
 
@@ -237,7 +280,10 @@ Obviously stories are small chunks of work, but how small should they be?  The a
 
 #### Testable  
 Every story needs to be testable in order to be “done.”  In fact, I like to think of testable meaning acceptance criteria can be written immediately.  Thinking this way encourages more collaboration up front, builds quality in by moving QA up in the process, and allows for easy transformation to an acceptance test-driven development (ATDD) process.  As with negotiable above, asking the magic question can help ensure the user story is testable as well.
+
+[Credit For This Section](https://agileforall.com/new-to-agile-invest-in-good-user-stories/)
  
+ <a name="1.6"></a>
 ## Story Points
 ### What is a Story Point?
 >“A Story Point is a relative unit of measure, decided upon and used by individual Scrum teams, to provide relative estimates of effort for completing requirements“
@@ -262,6 +308,9 @@ But to try and match Story Points to hours is missing the point. What’s import
 
 **The real reason for using Story Points is that they’re accurate**
 
+[Credit For This Section](https://www.scrum.org/resources/blog/why-do-we-use-story-points-estimating)
+
+<a name="1.7"></a>
 ## Fibonacci Series
 Chances are that you’ve had the experience of being given an estimate that turned out to be completely wrong—the car wasn’t repaired in two days or the table at the restaurant wasn’t ready in 15 minutes.
 
@@ -322,6 +371,7 @@ Each member of the estimation team, aside from the moderator, needs their own de
 6. The next user story is introduced for estimation and the entire process repeats.
 
 ![Fibonacci Graph](https://cdn-cashy-static-assets.lucidchart.com/marketing/blog/2020Q3/fibonacci-scale-agile/Fibonacci-scale.png)
+[Image Credits](https://www.lucidchart.com/blog/fibonacci-scale-for-agile-estimation#:~:text=Story%20points%20are%20used%20to,it%20will%20take%20to%20complete)
 
 ### Benefits of using Fibonacci Agile estimation
 
@@ -347,6 +397,9 @@ For example, a 1 could mean that complexity is minimal, and the story point can 
 
 By assigning story points higher numbers, it forces the team to realistically look at the complexity and effort required to complete the task, which can lead to more accurate estimates.
 
+[Credit For This Section](https://www.lucidchart.com/blog/fibonacci-scale-for-agile-estimation#:~:text=Story%20points%20are%20used%20to,it%20will%20take%20to%20complete.)
+
+<a name="1.8"></a>
 ## Difference Between Epics, Stories and Tasks
 
 ### Epic
@@ -385,6 +438,9 @@ The team takes the first story and breaks it down in to tasks:
 >
 >etc.
 
+[Credit For This Section](https://pm.stackexchange.com/a/16742)
+
+<a name="1.9"></a>
 ## What and Why we 'Sprint'
 
 ### What are sprints?
@@ -401,6 +457,7 @@ The many similarities between agile values and scrum processes lead to a fair as
 ### How to plan and execute scrum sprints
 
 ![Scrum Sprint Graphic](https://wac-cdn.atlassian.com/dam/jcr:14abbbfb-5870-4c24-8b26-c5a56b25de59/scrum_process_atlassian.svg?cdnVersion=282)
+[Image Credits](https://www.atlassian.com/agile/scrum/sprints)
 
 The scrum folks really did think of everything. In order to plan your upcoming sprint, you use the sprint planning meeting! Sprint planning is a collaborative event where the team answers two basic questions: What work can get done in this sprint and how will the chosen work get done?
 
@@ -437,16 +494,19 @@ Don't:
 * Also, don’t take on a large amount of unknown or high-risk work. Break down stories that are large or have high uncertainty, and don't be afraid to leave some of that work for the next sprint.
 * If you hear concerns from the team, whether it’s about velocity, low-certainty work, or work they think is bigger than what they estimated, don’t ignore it. Address the issue, and recalibrate when necessary.
 
-## Standups, Reviews, Constant Communication
-## What does that mean for how we operate?
+[Credit For This Section](https://www.atlassian.com/agile/scrum/sprints)
 
+---
+<a name="2"></a>
 # Jira
+<a name="2.1"></a>
 ## Jira 101
 Jira will turn your dev team into one of the most productive in your industry. Want proof? It’s trusted by 65,000+ organizations worldwide, including innovative leaders like Cisco, Square, Spotify, eBay, and Airbnb.
 
 In addition to project management, Jira is also known for its bug tracking functionality. That’s one of the many reasons why this tool is popular amongst software development teams. 
 
 ![Jira Intro Screen](https://ceblog.s3.amazonaws.com/wp-content/uploads/2021/01/12222707/image1-12-1536x844.png)
+[Image Credits](https://www.crazyegg.com/blog/jira-review/)
 
 Compared to other agile project management solutions for IT teams and developers, Jira is second to none. Recently, Jira has attempted to pivot some of its products for all types of teams and organizations. This includes project management solutions for marketing, operations, HR, finance, legal, and other use cases. 
 
@@ -456,6 +516,7 @@ But the project management and issue tracking solutions for software developers 
 This is the project management and issue tracking solution that makes project management a breeze. When most people refer to “Jira” they’re referring to Jira Software, even though there are several other Jira products.
 
 ![Jira Board View](https://ceblog.s3.amazonaws.com/wp-content/uploads/2021/01/12222652/image6-8.png)
+[Image Credits](https://www.crazyegg.com/blog/jira-review/)
 
 Again, this solution is designed specifically for agile software development teams. It helps agile teams plan sprints, allocate tasks, and prioritize work with total transparency and team visibility.
 
@@ -500,6 +561,9 @@ Overall, Jira Software is the gold standard in the world of agile project manage
 
 * **No Timeline Views:** Lots of project management software comes with a Gantt chart or timeline view. Jira does not. Timelines are useful for seeing which tasks and subtasks are connected with one another. With a timeline view, project managers can adjust schedules if a problem arises in one task that will impact others. To get this type of functionality, you’d have to get a separate Gantt chart app and connect it to Jira through the Atlassian marketplace.
 
+[Credit For This Section](https://www.crazyegg.com/blog/jira-review/)
+
+<a name="2.2"></a>
 ## Jira 102
 
 ### Getting Started with Jira* 
@@ -517,6 +581,7 @@ Typically, your Development Manager will have already created a Scrum or Kanban 
 By moving an issue to In Progress, you are indicating that work has started on it. At this stage, you will need to assign it to yourself, so that everyone knows who is working on it. You may also want to add some technical details about the issue – it's helpful for your teammates to know as much information as possible about the issues you're working on.
 
 ![Jira In Progress](https://confluence.atlassian.com/jirasoftwareserver/files/938845161/966063454/1/1549883633741/tut2_board1.png)
+[Image Credits](https://confluence.atlassian.com/jirasoftwareserver/getting-started-as-a-jira-software-user-938845161.html)
 
 1. In the **Active sprints** of your board, select the issue in the **In Progress** column. The issue is displayed in the Issue Detail view.
 2. In the Issue Detail view, select **Edit** from the 'cog' drop-down. The 'Edit Issue' dialog will be displayed.
@@ -547,17 +612,24 @@ Implement code, art, fixes as necessary. Update your task in Jira with screensho
 Move your task to **For Review**. Create a pull request for your feature/fix branch.
 
 ![Jira Development](https://wac-cdn.atlassian.com/dam/jcr:f79ec55e-02d6-42ad-a994-fcce2cd1dab1/dev-tools-ticketview.png?cdnVersion=282)
+[Image Credits](https://www.atlassian.com/software/jira/guides/developers/basics#step-five)
 
 #### Step 6 - Complete work
 Once your work/pull request is approved...
 
 Move your task to **Deployed**
 
-# Additonal Reading for Jira and Agile
-[Software Development](https://www.atlassian.com/software-development)
-[Agile Development](https://www.atlassian.com/agile/software-development)
+[Credit For This Section](https://confluence.atlassian.com/jirasoftwareserver/getting-started-as-a-jira-software-user-938845161.html)
 
+<a name="2.3"></a>
+# Additonal Reading for Jira and Agile
+* [Software Development](https://www.atlassian.com/software-development)
+* [Agile Development](https://www.atlassian.com/agile/software-development)
+
+---
+<a name="3"></a>
 # GitHub
+<a name="3.1"></a>
 ## GitHub/GitKraken 101
 ### Making Commits
 A “commit” in github is essentially just making a save point in your work. Commits should happen often, for any small step you take that you’d like to come back to. If you’ve ever had something go wrong while playing a game and had to reload the save, only to lose like 2 hours of progress, you can understand why you would want to make lots of small, frequent save points.
@@ -661,6 +733,7 @@ Something that is saved on your local machine.
 #### Origin
 AKA remote. The version of the repository stored on Github. Not local.
 
+<a name="3.2"></a>
 ## GitHubFlow
 
 ### Create a branch
@@ -698,6 +771,9 @@ After your pull request is merged, delete your branch. This indicates that the w
 
 Don't worry about losing information. Your pull request and commit history will not be deleted. You can always restore your deleted branch or revert your pull request if needed.
 
+[Credit For This Section](https://docs.github.com/en/get-started/quickstart/github-flow)
+
+<a name="3.3"></a>
 ## GitFlow(not to be confused with GitHubFlow)
 
 ### What is Gitflow?
@@ -711,10 +787,14 @@ Gitflow is really just an abstract idea of a Git workflow. This means it dictate
 
 ![MainDevelop](https://wac-cdn.atlassian.com/dam/jcr:a13c18d6-94f3-4fc4-84fb-2b8f1b2fd339/01%20How%20it%20works.svg?cdnVersion=290)
 
+[Image Credits](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+
 Instead of a single main branch, this workflow uses two branches to record the history of the project. The main branch stores the official release history, and the develop branch serves as an integration branch for features. It's also convenient to tag all commits in the main branch with a version number.
 
 ### Feature branches
 ![FeatureBranch](https://wac-cdn.atlassian.com/dam/jcr:34c86360-8dea-4be4-92f7-6597d4d5bfae/02%20Feature%20branches.svg?cdnVersion=290)
+
+[Image Credits](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 
 Each new feature should reside in its own branch, which can be pushed to the central repository for backup/collaboration. But, instead of branching off of main, feature branches use develop as their parent branch. When a feature is complete, it gets merged back into develop. Features should never interact directly with main.
 
@@ -725,12 +805,16 @@ Feature branches are generally created off to the latest develop branch.
 ### Release branches
 ![ReleaseBranch](https://wac-cdn.atlassian.com/dam/jcr:8f00f1a4-ef2d-498a-a2c6-8020bb97902f/03%20Release%20branches.svg?cdnVersion=290)
 
+[Image Credits](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+
 Once develop has acquired enough features for a release (or a predetermined release date is approaching), you fork a release branch off of develop. Creating this branch starts the next release cycle, so no new features can be added after this point—only bug fixes, documentation generation, and other release-oriented tasks should go in this branch. Once it's ready to ship, the release branch gets merged into main and tagged with a version number. In addition, it should be merged back into develop, which may have progressed since the release was initiated.
 
 Using a dedicated branch to prepare releases makes it possible for one team to polish the current release while another team continues working on features for the next release. It also creates well-defined phases of development (e.g., it's easy to say, “This week we're preparing for version 4.0,” and to actually see it in the structure of the repository).
 
 ### Hotfix branches
 ![HotfixBranch](https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=290)
+
+[Image Credits](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 
 Maintenance or “hotfix” branches are used to quickly patch production releases. Hotfix branches are a lot like release branches and feature branches except they're based on main instead of develop. This is the only branch that should fork directly off of main. As soon as the fix is complete, it should be merged into both main and develop (or the current release branch), and main should be tagged with an updated version number.
 
@@ -751,3 +835,5 @@ The overall flow of Gitflow is:
 5. When the release branch is done it is merged into develop and main
 6. If an issue in main is detected a hotfix branch is created from main
 7. Once the hotfix is complete it is merged to both develop and main
+
+[Credit For This Section](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
