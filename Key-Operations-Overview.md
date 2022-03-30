@@ -558,17 +558,196 @@ Move your task to **Deployed**
 [Agile Development](https://www.atlassian.com/agile/software-development)
 
 # GitHub
-## GitHub 101
-## GitHub 102
-## Git Terminology
-## Conventional Commits(be a good commiter)
-## "Finish to Start" Logical Order(how to reduce conflicts in your commits)
-## GitHubFlow: Follow the Flow Dude
-## GitHub Best Practices
-## GitHub Best Practices Pt2: Electric Boogaloo
-## Okay So What is A Pull Request?
+## GitHub/GitKraken 101
+### Making Commits
+A “commit” in github is essentially just making a save point in your work. Commits should happen often, for any small step you take that you’d like to come back to. If you’ve ever had something go wrong while playing a game and had to reload the save, only to lose like 2 hours of progress, you can understand why you would want to make lots of small, frequent save points.
+
+To make your commits, follow these steps:
+1. Make sure that everything you’re committing is saved. It’s usually best to close out of the engine to be sure you didn’t miss anything.
+2. On GitKraken, familiarize yourself with the panel below.
+   * **A**. This shows the number of files changed since the last commit. The trash can button will delete all changes made, rolling your work back to the last commit.
+   * **B**. This shows all “unstaged” files. These are files that have been changed, but have not been selected to have those changes committed. You can stage each file individually or stage all of them at once.
+   * **C**. This area will list all “staged” files. Files here have been selected to go into the commit, to have their changes saved. You can unstage files if needed.
+   * **D**. The commit message/summary is mandatory, and should be a very brief description of the changes. The description is optional, and is for if you need to add more notes/explanations to your commit summary.
+   * **E**. This is the button to finalize your commit. Once you have files staged and a summary for them, you’ll be able to click it and commit your changes.
+3. Stage the files you want to save the changes to
+   * NOTE: Sometimes Unreal makes changes to files you didn’t mean to change. Only stage the files that you intentionally changed
+   * If there are files that you don’t want to save the changes to, after your commit you can hit the delete button (A) to undo the changes to them.
+4. Give your commit a summary to describe what the changes are
+5. Commit your files!
+
+
+![Commit](https://i.imgur.com/mBw6Aom.png)
+### Preparing your Pull Request
+
+The first thing to do when you’re ready to put up your pull request (PR) is to make sure everything is in order on your end. Check that you’ve got everything saved and close out of Unreal Engine. Go over your commits and make sure that you’ve only changed the files you intended to mess with. Check that all of the files and changes conform to the style guide. **Test your changes** so that you can be sure everything works properly.
+
+Once you’re confident that everything is ready, follow these steps:
+
+1. **Push** your branch up to the origin (the button is in the top-middle of GitKraken)
+   * Do this so that there is a finished version of your branch saved somewhere other than just your personal computer, just in case something happens during the merging process
+   * Once this is done, **don’t push anything else** until the very end
+2. Swap to the **dev branch** and pull it to make sure it’s up to date
+   * You can swap branches by double clicking on their name, either in the sidebar on the left or in the flow chart in the middle
+   * The pull button is next to the push button, in the top-middle of the screen
+3. Once dev is up to date, there are two options
+   * If you’re concerned about potential merge conflicts (i.e. if you think you’ve been working on the same files as another branch, etc.), go to step 4
+   * Otherwise, go to step 5
+4. [If you’re worried about merge conflicts] Swap back to your working branch and make a new branch from it. The name of the branch isn’t important, it’s basically a burner branch. Something like “merge-testing” would be appropriate
+   * The branch button is next to the push button as well (top-middle area)
+5. Merge dev into your branch. If you’re using a testing branch, merge it into that one. Otherwise, merge it into your working branch.
+   * To do this, while on the branch you’re merging into, right-click on the dev branch
+   * Choose the option that says “Merge dev into [branch name]”
+      * If no changes have been made to dev since you made your branch, the option may say “Merge [branch name] into dev” instead. If it does, DO NOT CLICK IT. Only ever merge dev into your branch
+6. Work through any merge conflicts that happen. Most of the time, as long as you’re careful not to work on the same files as someone else, there won’t be any. But if there are conflicts, don’t hesitate to reach out and ask for help working through them. You may need to work with whoever was also working on the conflicted files to get it fixed.
+7. After you’re done with the merge, open the engine back up and check that all of your work is how it’s supposed to be. Make sure everything is still there and working properly. Test as much as you need to.
+   * If something’s not okay, **reach out immediately** for help. Just don’t commit any changes that aren’t good.
+8. If you made a testing branch for this PR, once everything is good you should either merge that testing branch into your original working branch, or (if nothing went wrong in the merge) just merge dev into your original branch
+9. Push your branch up to the origin again, and go make your pull request!
+
+### Making your Pull Request
+After following the above steps for committing your changes and preparing for your pull request, you’re now ready to actually make the pull request. To do so:
+
+1. Navigate to the project repository on github’s website
+2. Under the project’s name, go to the “Pull requests” tab and click the green “New pull request” button on the right side
+   * When you get to the repo initially, there may be a banner that says that your branch had recent pushes to it. If so, you can just click the button on that to start the PR
+3. Under the heading “Comparing changes”, there will be a banner with two dropdowns. Before starting your PR, set the **base** branch to “dev” and the **compare** branch to the one you’re making the PR for, then click “Create pull request”
+4. On the “Open a pull request” page, the fields for the title and the body of the pull request should automatically fill with the name of your branch and our pull request template, respectively
+5. Reformat the title. It **must** start with the tag for the Jira card associated with the changes you’ve been working on
+   * It should be formatted as “ATJ-###” followed by a name for the work in title-case, i.e. “ATJ-1234 Park Foliage Placement”
+6. Fill out the body template with each step:
+   * **Description:** Give a rundown of all of the changes that you made
+   * **Checklist:** Check that each of these items is true/do the task required of them, and once they’re good you can replace the space inside the square brackets with an x to check them off (“[ ]” → “[x]”)
+      * “Pull Request target branch is NOT #main” means to make sure the branch selected for the base branch of the PR is set to dev, not main
+![Base Dev](https://i.imgur.com/iL1d6GE.png)
+
+      * To request a reviewer, click the gear icon on the right sidebar next to “Reviewers” and select the person or people who would be most appropriate to review your work. Usually, this would be the project manager, producer, and/or your team lead
+   * **Related Card:** If your PR closes out more than one Jira card, paste a link to the one(s) not included in the title here
+   * **Context, Testing, Screenshots:** Exactly as described in the template, just answer the questions asked. Filling out each of these is important! If you’ve got anything at all visual, add screenshots or even a video recording
+7. Once everything is filled out, create the pull request!
+8. At least one of your reviewers should look over it soon and leave a response. If everything’s good, they’ll approve it to be merged. If not, they’ll request changes or clarifications on things. Read their feedback, and respond appropriately
+   * In the case of requesting changes, make those changes and respond back to let them know
+   * Usually the reviewer will go ahead and merge your branch once they approve it. If your PR is approved but not merged, you can merge it yourself
+
+### Important Terms
+
+#### Commit
+The basic building block of working with github. A commit saves a snapshot of the project that you can go back to if needed. It’s stored on your local branch until pushed.
+
+#### Push
+Sending the local version of your branch, with each commit, to be stored on the origin. This means that there is a version of your work hosted remotely, rather than it only being stored on your local machine.
+
+#### Pull
+Grabbing the files from the origin version of the branch you’re pulling, and storing them on your local machine. This only updates a single branch with a new version of that branch; it doesn’t merge two different branches.
+
+#### Pull Request
+This is a formal request to have the changes made in your branch merged into the base branch of the project.
+
+#### Stage
+Selecting files to be committed. Only staged files will be included in a commit.
+
+#### Unstage
+Removing files from the list of changes that will be committed.
+
+#### Merge
+Merging takes two branches of the repository and combines them together. The base branch takes on the new changes from the compared branch, and the compared branch is left unchanged. You merge a compared branch into the base branch.
+
+#### Merge Conflict
+A conflict occurs during a merge if a file has had conflicting changes made to it on the two branches. To resolve the conflict, you decide which changes or version of the file to keep. If both sets of changes are equally important, you may need to redo one set of changes in the other version of the file. **Never** try to resolve merge conflicts without consulting the team, so we can be sure no one loses their work.
+
+#### Local
+Something that is saved on your local machine.
+
+#### Origin
+AKA remote. The version of the repository stored on Github. Not local.
+
+## GitHubFlow
+
+### Create a branch
+
+Create a branch in your repository. 
+
+By creating a branch, you create a space to work without affecting the default branch. Additionally, you give collaborators a chance to review your work.
+
+### Make changes
+
+On your branch, make any desired changes to the repository.
+
+Your branch is a safe place to make changes. If you make a mistake, you can revert your changes or push additional changes to fix the mistake. Your changes will not end up on the default branch until you merge your branch.
+
+Commit and push your changes to your branch. Give each commit a descriptive message to help you and future contributors understand what changes the commit contains.
+
+Ideally, each commit contains an isolated, complete change. This makes it easy to revert your changes if you decide to take a different approach. For example, if you want to rename a variable and add some tests, put the variable rename in one commit and the tests in another commit. Later, if you want to keep the tests but revert the variable rename, you can revert the specific commit that contained the variable rename. If you put the variable rename and tests in the same commit or spread the variable rename across multiple commits, you would spend more effort reverting your changes.
+
+By committing and pushing your changes, you back up your work to remote storage. This means that you can access your work from any device. It also means that your collaborators can see your work, answer questions, and make suggestions or contributions.
+
+### Create a pull request
+Create a pull request to ask collaborators for feedback on your changes. Pull request review is so valuable that some repositories require an approving review before pull requests can be merged. If you want early feedback or advice before you complete your changes, you can mark your pull request as a draft. 
+
+When you create a pull request, include a summary of the changes and what problem they solve. You can include images, links, and tables to help convey this information. If your pull request addresses an issue, link the issue so that issue stakeholders are aware of the pull request and vice versa. If you link with a keyword, the issue will close automatically when the pull request merges.
+
+### Address review comments(if any)
+
+Reviewers should leave questions, comments, and suggestions. Reviewers can comment on the whole pull request or add comments to specific lines. You and reviewers can insert images or code suggestions to clarify comments.
+
+You can continue to commit and push changes in response to the reviews. Your pull request will update automatically.
+
+### Delete your branch
+
+After your pull request is merged, delete your branch. This indicates that the work on the branch is complete and prevents you or others from accidentally using old branches. For more information, see "Deleting and restoring branches in a pull request."
+
+Don't worry about losing information. Your pull request and commit history will not be deleted. You can always restore your deleted branch or revert your pull request if needed.
+
 ## GitFlow(not to be confused with GitHubFlow)
-## Git Versioning
-## How GitHub Works with Teams
 
+### What is Gitflow?
+Giflow is an alternative Git branching model that involves the use of feature branches and multiple primary branches. It was first published and made popular by Vincent Driessen at nvie. Compared to trunk-based development, Giflow has numerous, longer-lived branches and larger commits. Under this model, developers create a feature branch and delay merging it to the main trunk branch until the feature is complete. These long-lived feature branches require more collaboration to merge and have a higher risk of deviating from the trunk branch. 
 
+Gitflow can be used for projects that have a scheduled release cycle and for the DevOps best practice of continuous delivery. This workflow doesn’t add any new concepts or commands beyond what’s required for the Feature Branch Workflow. Instead, it assigns very specific roles to different branches and defines how and when they should interact. In addition to feature branches, it uses individual branches for preparing, maintaining, and recording releases. Of course, you also get to leverage all the benefits of the Feature Branch Workflow: pull requests, isolated experiments, and more efficient collaboration.
+
+Gitflow is really just an abstract idea of a Git workflow. This means it dictates what kind of branches to set up and how to merge them together. We will touch on the purposes of the branches below.
+
+### Develop and main branches
+
+![MainDevelop](https://wac-cdn.atlassian.com/dam/jcr:a13c18d6-94f3-4fc4-84fb-2b8f1b2fd339/01%20How%20it%20works.svg?cdnVersion=290)
+
+Instead of a single main branch, this workflow uses two branches to record the history of the project. The main branch stores the official release history, and the develop branch serves as an integration branch for features. It's also convenient to tag all commits in the main branch with a version number.
+
+### Feature branches
+![FeatureBranch](https://wac-cdn.atlassian.com/dam/jcr:34c86360-8dea-4be4-92f7-6597d4d5bfae/02%20Feature%20branches.svg?cdnVersion=290)
+
+Each new feature should reside in its own branch, which can be pushed to the central repository for backup/collaboration. But, instead of branching off of main, feature branches use develop as their parent branch. When a feature is complete, it gets merged back into develop. Features should never interact directly with main.
+
+Note that feature branches combined with the develop branch is, for all intents and purposes, the Feature Branch Workflow. But, the Gitflow workflow doesn’t stop there.
+
+Feature branches are generally created off to the latest develop branch.
+
+### Release branches
+![ReleaseBranch](https://wac-cdn.atlassian.com/dam/jcr:8f00f1a4-ef2d-498a-a2c6-8020bb97902f/03%20Release%20branches.svg?cdnVersion=290)
+
+Once develop has acquired enough features for a release (or a predetermined release date is approaching), you fork a release branch off of develop. Creating this branch starts the next release cycle, so no new features can be added after this point—only bug fixes, documentation generation, and other release-oriented tasks should go in this branch. Once it's ready to ship, the release branch gets merged into main and tagged with a version number. In addition, it should be merged back into develop, which may have progressed since the release was initiated.
+
+Using a dedicated branch to prepare releases makes it possible for one team to polish the current release while another team continues working on features for the next release. It also creates well-defined phases of development (e.g., it's easy to say, “This week we're preparing for version 4.0,” and to actually see it in the structure of the repository).
+
+### Hotfix branches
+![HotfixBranch](https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=290)
+
+Maintenance or “hotfix” branches are used to quickly patch production releases. Hotfix branches are a lot like release branches and feature branches except they're based on main instead of develop. This is the only branch that should fork directly off of main. As soon as the fix is complete, it should be merged into both main and develop (or the current release branch), and main should be tagged with an updated version number.
+
+Having a dedicated line of development for bug fixes lets your team address issues without interrupting the rest of the workflow or waiting for the next release cycle. You can think of maintenance branches as ad hoc release branches that work directly with main.
+
+### Summary
+Some key takeaways to know about Gitflow are:
+
+* The workflow is great for a release-based software workflow.
+* Gitflow offers a dedicated channel for hotfixes to production.
+ 
+The overall flow of Gitflow is:
+
+1. A develop branch is created from main
+2. A release branch is created from develop
+3. Feature branches are created from develop
+4. When a feature is complete it is merged into the develop branch
+5. When the release branch is done it is merged into develop and main
+6. If an issue in main is detected a hotfix branch is created from main
+7. Once the hotfix is complete it is merged to both develop and main
