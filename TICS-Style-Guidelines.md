@@ -3,12 +3,12 @@
 <a name="purpose"></a>
 ## Purpose
 
-The following article details **Truly Integrated Computing's** *default style guide* that should be followed **AT ALL TIMES**. This article covers a variety of topics: commit strategy, github and jira best practices, naming conventions, directory structure, and best practices for different aspects of Program Development at TICS.
+The following article details **Truly Integrated Computing's** *default style guide* that should be followed **AT ALL TIMES**. This article covers a variety of topics: commit strategy, GitHub and Jira best practices, naming conventions, directory structure, and best practices for different aspects of Program Development at TICS.
 
 
 <a name="specificity note"></a>
 ##### Note: 
-Many of the following principles are written as **un-specific** guidelines as the overarching principles and concepts can be applied to any language. However, on occasion a "LANGUAGE SPECIFIC" tag is added. _If you do not know counterpart to a specific section, please ask and a special note will be added for future reference._
+Many of the following principles are written as **un-specific** guidelines as the overarching principles and concepts can be applied to any language. However, on occasion a "LANGUAGE SPECIFIC" tag is added to denote a guideline that applies to only one or a few languages. _If you do not know counterpart to a specific section, please ask and a special note will be added for future reference._
 
 <a name="style disclaimer"></a>
 ##### ***Disclaimer:***
@@ -37,7 +37,7 @@ Many of the following principles are written as **un-specific** guidelines as th
 <a name="0"></a>
 ## 0. Important Terminology
 
-Before we get into some specific guides and examples, a few important terms are highlighted below to help with any misunderstanding. 
+Before we get into some specific guides and examples, a few important terms are highlighted below to help with any misunderstandings. 
 
 ***Will be filled out over time...***
 
@@ -50,9 +50,9 @@ These principles have been adapted from [idomatic.js style guide](https://github
 <a name="1.1"></a>
 ### 1.1 If your project already has a style guide, you should follow it
 
-In general, if you are working on a project or with a team that has a pre-existing style guide, it should be respected. *Any inconsistency between an existing style guide and this guide should defer to the existing.*
+In general, if you are working on a project or with a team that has a pre-existing style guide, it should be respected. *Any inconsistency between an existing style guide and this guide should defer to the existing style guide.*
 
-Style guides should be living documents however and you should propose style guide changes this guide if you feel the change benefits all usages.
+Style guides should be living documents however and you should propose style guide changes this guide if you feel the changes benefit all usages.
 
 > ###### "Arguments over style are pointless. There should be a style guide, and you should follow it."
 > [_Rebecca Murphey_](https://rmurphey.com)
@@ -60,16 +60,18 @@ Style guides should be living documents however and you should propose style gui
 <a name="1.2"></a>
 ### 1.2 All structure, assets, and code in any TICS Project (_specifically inside of a editor)_ should look like a single person created it, no matter how many people contributed
 
-Moving from one project to another should not cause a re-learning of style and structure. Conforming to a style guide removes unneeded guesswork and ambiguities.
+Moving from one project to another should not cause a re-learning of style and structure. 
 
-It also allows for more productive creation and maintenance as one does not need to think about style, simply follow instructions. This style guide is written with best practices in mind, meaning that by following this style guide you will also minimize hard to track issues.
+Conforming to a style guide removes unneeded guesswork and ambiguities and it allows for more productive creation and maintenance as one does not need to think about style: simply follow the instructions. 
+
+This style guide is written with best practices in mind, meaning that by following this style guide you will also minimize hard to track issues.
 
 *Keep in mind some languages have very specific styling, practice good language style where applicable.*
 
 <a name="1.3"></a>
-### 1.3 Friends do not let friends have bad style.
+### 1.3 Friends do not let friends have bad style (Period)
 
-If you see someone working either against a style guide or no style guide, try to correct them
+If you see someone working either against a style guide or with no style guide, try to correct them.
 
 When working within a team or discussing within a community such as [Unreal Slackers](http://join.unrealslackers.org/), it is far easier to help and to ask for help when people are consistent. Nobody likes to help untangle someone's Blueprint spaghetti or deal with assets with names they can't understand.
 
@@ -85,10 +87,12 @@ When joining our team one of your first questions should be "Do you have a style
 
 TICS employees aren't lawyers, but don't introduce illegal actions and behavior to a project, including but not limited to:
 
-* Don't distribute content you don't have the rights to distribute
-* Don't infringe on someone else's copyrighted or trademark material
-* Don't steal content
-* Follow licensing restrictions on content, e.g. attribute when attributions are needed
+<ul>
+    <li> Distributing content you don't have the rights to distribute </li>
+    <li> Infringing on someone else's copyrighted or trademarked material </li>
+    <li> Stealing content </li>
+    <li> Not following licensing restrictions on content, e.g. not attributing when attributions are needed </li>
+</ul>
 
 --- 
 
@@ -99,7 +103,7 @@ TICS employees aren't lawyers, but don't introduce illegal actions and behavior 
 <a name="2"></a>
 ## 2. How to Be a Good Committer
 
-Commits are at the heart of what we do when working in and out of repositories for our code. Thus it is incredibly important to understand the what, how, and why of being a 'Good Committer'. Below is a step by step break-down to help '1-up your commit game'.
+Commits are at the heart of what we do when working in and out of repositories for our code. Thus, it is incredibly important to understand the what, how, and why of being a 'Good Committer'. Below is a step by step break-down to help '1-up your commit game'.
 
 #### Sections
 
@@ -144,8 +148,8 @@ Commits are at the heart of what we do when working in and out of repositories f
 
 As a company we practice a philosophy coined: *“Many More, Much Smaller”* from the Geepaw of programming (literally, his name is Geepaw Hill). Normally, we reserve this idea for how to break down the massive feature sets in software so you will see us practice this in depth when we are creating tasks and user stories, but it is still applicable in theory here. Essentially the idea is that to deliver more value faster, you should instead work on delivering Many More Much Smaller items continuously (you can read/watch his series [here](https://www.geepawhill.org/2021/09/29/many-more-much-smaller-steps-first-sketch/)).
 
-So how does that relate to commits?* 
-For us we do it exactly as he says: *write many more, much smaller* commits. When you are working on a task, as you complete a small portion of the item assigned to you, you stage and commit the items related to that work that you just did. And then you move onto the next piece; stage and commit those. And so on and so forth.
+So how does that relate to commits?
+For us, we do it exactly as he says: *write many more, much smaller* commits. When you are working on a task, as you complete a small portion of the item assigned to you, you stage and commit the items related to that work that you just did. And then you move onto the next piece; stage and commit those, and so on and so forth until the task is complete.
 
 
 
